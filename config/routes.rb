@@ -1,3 +1,5 @@
+require "ruby_event_store/browser/app"
+
 Rails.application.routes.draw do
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
@@ -11,4 +13,10 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index"
+
+  if Rails.env.development?
+    mount RubyEventStore::Browser::App.for(
+      event_store_locator: -> { Rails.configuration.event_store }
+    ) => "/res"
+  end
 end
