@@ -16,8 +16,8 @@ with its design.
 | ID   | Epic           | Story                                                            | Status                             |
 | ---- | -------------- | ---------------------------------------------------------------- | ---------------------------------- |
 | S1.1 | Foundation     | App setup (Rails, PostgreSQL, Sidekiq, configuration)            | Done                               |
-| S1.2 | Foundation     | Event store base (tables, client, Fact, EventStore)              | In progress: tables done           |
-| S1.3 | Foundation     | Command bus, handlers, subscriptions                             | Planned                            |
+| S1.2 | Foundation     | Event store base (tables, client, Fact, EventStore)              | Done                               |
+| S1.3 | Foundation     | Command bus, handlers, subscriptions                             | Done                               |
 | S2.1 | Billetto API   | API client (auth, paging, retries, own errors)                   | Planned                            |
 | S2.2 | Billetto API   | Data validation (mapper), checked against a real sample response | Planned                            |
 | S2.3 | Billetto API   | Fake adapter for tests                                           | Planned                            |

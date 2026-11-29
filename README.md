@@ -5,9 +5,9 @@ lets signed-in users like or dislike them. Votes are stored as domain events
 in Rails Event Store, and the counts on the page are built from those events.
 Sign-up, login and logout use Clerk.
 
-**Status:** setup is done (Rails, PostgreSQL, Rails Event Store tables, Sidekiq,
-RSpec, CI). The features are being built story by story; see
-[docs/PLANNING.md](docs/PLANNING.md) for what is done and what is next.
+**Status:** setup and foundation done (facts, event store wrapper, command bus,
+async handlers, subscriptions). Billetto integration is next; see
+[docs/PLANNING.md](docs/PLANNING.md).
 
 ## Requirements
 
@@ -63,8 +63,7 @@ transaction commits.
 | `app/read_models/`  | Tables built from facts, for display                    |
 | `lib/`              | Infrastructure: facts, event store wrapper, command bus |
 
-More detail will go in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) as each
-part is built.
+Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## Vote integrity
 
@@ -90,5 +89,5 @@ I used an AI assistant (Claude) during this assignment for:
   Clerk secret key needed at boot, and the missing `ostruct` dependency.
 - **Documentation:** drafting the wording of this README and the docs.
 
-I ran every command and test myself, and the decisions in
-`docs/DECISIONS.md` are my own.
+I wrote the implementation and the specs myself, ran every command and test,
+and the decisions in `docs/DECISIONS.md` are my own.
