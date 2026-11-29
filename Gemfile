@@ -62,12 +62,14 @@ gem "sidekiq", "~> 8.1"
 
 gem "clerk-sdk-ruby", "~> 9.0", require: "clerk"
 
-gem "dotenv-rails", "~> 3.2", groups: [:development, :test]
+gem "dotenv-rails", "~> 3.2", groups: [ :development, :test ]
 
-gem "rspec-rails", "~> 8.1", groups: [:development, :test]
-gem "factory_bot_rails", "~> 6.5", groups: [:development, :test]
+gem "rspec-rails", "~> 8.1", groups: [ :development, :test ]
+gem "factory_bot_rails", "~> 6.5", groups: [ :development, :test ]
 
 gem "webmock", "~> 4.0", group: :test
 gem "capybara", "~> 3.40", group: :test
 gem "cuprite", "~> 0.21", group: :test
 gem "ruby_event_store-rspec", "~> 3.2", group: :test
+
+gem "ostruct", "~> 0.6.3"
