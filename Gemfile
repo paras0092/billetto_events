@@ -52,3 +52,22 @@ group :development do
   # Use console on exceptions pages [https://github.com/rails/web-console]
   gem "web-console"
 end
+
+gem "rails_event_store", "~> 3.2"
+
+gem "faraday", "~> 2.15"
+gem "faraday-retry", "~> 2.4"
+
+gem "sidekiq", "~> 8.1"
+
+gem "clerk-sdk-ruby", "~> 9.0", require: "clerk"
+
+gem "dotenv-rails", "~> 3.2", groups: [:development, :test]
+
+gem "rspec-rails", "~> 8.1", groups: [:development, :test]
+gem "factory_bot_rails", "~> 6.5", groups: [:development, :test]
+
+gem "webmock", "~> 4.0", group: :test
+gem "capybara", "~> 3.40", group: :test
+gem "cuprite", "~> 0.21", group: :test
+gem "ruby_event_store-rspec", "~> 3.2", group: :test
