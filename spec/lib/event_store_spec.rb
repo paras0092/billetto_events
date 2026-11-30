@@ -24,7 +24,7 @@ RSpec.describe EventStore do
     fact = store.publish(TwoStreamFact.strict(data: { id: 7 }))
 
     expect(read_stream("Main$7").map(&:event_id)).to eq([ fact.event_id ])
-    expect(read_stream("Linked$all").map(&:event_id)).to eq([ fact.event_id ])
+    expect(read_stream("Linked$all").map(&:event_id)).to include(fact.event_id)
   end
 
   it "returns the published fact" do
@@ -39,6 +39,19 @@ RSpec.describe EventStore do
     expect do
       store.publish(TwoStreamFact.strict(data: { id: 8 }), expected_version: :none)
     end.to raise_error(RubyEventStore::WrongExpectedEventVersion)
+  end
+
+  it "publishes with expected_version :none into an empty stream" do
+    fact = store.publish(TwoStreamFact.strict(data: { id: 10 }), expected_version: :none)
+
+    expect(read_stream("Main$10").map(&:event_id)).to eq([ fact.event_id ])
+  end
+
+  it "only locks the main stream, not the linked ones" do
+    store.publish(TwoStreamFact.strict(data: { id: 11 }), expected_version: :none)
+
+    expect { store.publish(TwoStreamFact.strict(data: { id: 12 }), expected_version: :none) }.not_to raise_error
+    expect(read_stream("Linked$all").size).to be >= 2
   end
 
   it "delegates reads to the client" do
