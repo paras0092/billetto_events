@@ -1,0 +1,16 @@
+<h1>Upcoming events</h1>
+
+<% if @events.any? %>
+  <ul class="events">
+    <%= render partial: "events/event", collection: @events, as: :event %>
+  </ul>
+<% elsif @page > 1 %>
+  <p>No more events.</p>
+<% else %>
+  <p>No upcoming events yet. Run <code>bin/rails billetto:import</code> to fetch them.</p>
+<% end %>
+
+<nav class="pagination">
+  <%= link_to "Previous", root_path(page: @page - 1) if @page > 1 %>
+  <%= link_to "Next", root_path(page: @next_page) if @next_page %>
+</nav>

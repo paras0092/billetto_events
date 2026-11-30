@@ -21,4 +21,7 @@ Rails.application.routes.draw do
       event_store_locator: -> { Rails.configuration.event_store }
     ) => "/res"
   end
+
+  root "events#index"
+  resources :events, only: :index
 end

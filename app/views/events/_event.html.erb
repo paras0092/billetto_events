@@ -1,0 +1,20 @@
+<li id="<%= dom_id(event) %>" class="event">
+  <% if event.image_url.present? %>
+    <%= image_tag event.image_url, alt: "", loading: "lazy", class: "event-image" %>
+  <% end %>
+
+  <div class="event-body">
+    <h2><%= link_to_if event.url.present?, event.title, event.url, target: "_blank", rel: "noopener noreferrer" %></h2>
+
+    <p class="event-date">
+      <time datetime="<%= event.starts_at.iso8601 %>"><%= l(event.starts_at, format: :long) %></time>
+      <% if event.ends_at.present? %>
+        – <time datetime="<%= event.ends_at.iso8601 %>"><%= l(event.ends_at, format: :long) %></time>
+      <% end %>
+    </p>
+
+    <% if event.description.present? %>
+      <p><%= truncate(event.description, length: 200) %></p>
+    <% end %>
+  </div>
+</li>
