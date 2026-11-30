@@ -1,0 +1,569 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "2102745",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "Ohøj Olav - Comedyshow med Olav Lundsgaard",
+      "description": "For 4.gang skal stand up komiker Olav Lundsgaard på tour i Danmark. Det bliver i efteråret 2027 med showet Ohøj Olav.Olavs krøllede hjerne og sans for komiske betragtninger levere igen jokes og spas på ny.Så kig forbi til en sjov aften.Olav har autisme og burger sin krøllede hjerne til skøre random facts som kun han kan.Han lavede showet Kun et menneske 2020 på et fyldt Comedy ZOO, I 2022 og '23 lavede han Stativ autist kasket foran over 200 mennesker på Magasinet i Odense, 2 udsolgte shows på Comedy ZOO og 1 udsolgt mere i København.Og hans 3.show i 2025 'Komikeren, der vil vide hvem der har lavet lort i hans liv' blev lavet i 9 danske byer. Deriblandt Bremen teater i KøbenhavnAlle 3 shows kan ses på YouTube",
+      "url": "https://billetto.dk/e/ohoj-olav-comedyshow-med-olav-lundsgaard-billetter-2102745?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/ohoj-olav-comedyshow-med-olav-lundsgaard-billetter-2102745?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/g0w5shd9hedxic4f43tnt5wbc33l?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=0%2C0%2C1365%2C768&s=2953978ad3524bc865c04f1eb5c8114d",
+      "availability": true,
+      "organiser": {
+        "id": 128700,
+        "name": "Olav Lundsgaard"
+      },
+      "minimum_price": {
+        "amount_in_cents": 120,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "film_media",
+        "category_localized": "Film, medier og tv",
+        "subcategory": "comedy",
+        "subcategory_localized": "Comedy",
+        "type": "appearance",
+        "type_localized": "Optræden, Signering"
+      },
+      "location": {
+        "location_name": "Børsen",
+        "address_line": "Gerritsgade 31",
+        "address_line_2": null,
+        "city": "Svendborg",
+        "postal_code": "5700",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Syddanmark",
+        "subregion": "Fyn",
+        "coordinates": {
+          "latitude": 55.0587,
+          "longitude": 10.6073
+        }
+      },
+      "startdate": "2027-10-09T18:00:00Z",
+      "enddate": "2027-10-09T19:30:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
+      "id": "2102705",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "Offline Onsdag: Øreringe & Øl",
+      "description": "✨ ØRERINGE & ØL ✨\nKom og lav dine egne øreringe hos Bellis! Vi finder perler, ædelsten, farver og fine former frem, så du kan sammensætte et par, der passer lige til dig, din mor, kæreste eller søster.\nDu behøver ikke have prøvet at lave smykker før – vi guider dig undervejs, og du går selvfølgelig hjem med dine egne hjemmelavede øreringe. ✨\nPrisen er inklusiv materialer og en grøn tuborg (eller lemonade), så du kan sidde med noget godt i glasset, mens du nørkler:)\nKom alene eller tag en ven med under armen. Vi sørger for materialer, inspiration og hyggelig stemning<33\n__________________________________________________________\nPraktisk info:\nAdresse: Graven 21, 8000 Aarhus C\nTidspunkt: 17:00-19:00\nPris: 200 kr. inkl. Grøn tuborg el. Lemonade\nOBS: Billetter refunderes ikke. \n__________________________________________________________\n🌼 Om Kulturforening Bellis 🌼\n\nKulturforening Bellis er et frivilligt fællesskab for unge (18–35+), der udvikler og afvikler workshops og kulturelle events inden for kunst, design, litteratur og musik.\n\nVi er en del af familien hos Kulturbodega Bellis og fungerer som et kreativt arbejdsfællesskab. Sammen bidrager vi til et levende og nærværende kulturliv i Aarhus. \n__________________________________________________________\n🌴 Om Kulturbodega Bellis 🌴\nVi er dit nye hangout spot i Graven.\nSving forbi til en kaf’ og BMO, en bajer og brætspil,\neller invitér dine venner herned til lækker vin og mad!\nJoin vores events fyldt med gode venner og nærvær.\nFind balancen i hverdagen.\nCONNECT - CREATE - CELEBRATE",
+      "url": "https://billetto.dk/e/offline-onsdag-oreringe-ol-billetter-2102705?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/offline-onsdag-oreringe-ol-billetter-2102705?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/gagevc1d83mjutp0e97ky86p8tp4?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=71%2C0%2C1906%2C1072&s=83ab848a0209daf8e828e0e6593ff5cc",
+      "availability": true,
+      "organiser": {
+        "id": 3864131,
+        "name": "Kulturbodega Bellis"
+      },
+      "minimum_price": {
+        "amount_in_cents": 200,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "hobbies",
+        "category_localized": "Hobbyer & Specielle Interesser",
+        "subcategory": "diy",
+        "subcategory_localized": "Gør-det-selv",
+        "type": "class_training",
+        "type_localized": "Kursus, Workshop, Træning"
+      },
+      "location": {
+        "location_name": "Kulturbodega Bellis",
+        "address_line": "Graven 21",
+        "address_line_2": null,
+        "city": "Aarhus",
+        "postal_code": "8000",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Midtjylland",
+        "subregion": "Østjylland",
+        "coordinates": {
+          "latitude": 56.1584,
+          "longitude": 10.2104
+        }
+      },
+      "startdate": "2027-01-13T16:00:00Z",
+      "enddate": "2027-01-13T18:00:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
+      "id": "2102698",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "AMPLIFY",
+      "description": "AMPLIFY\nOne vision. Many voices. One powerful expression.\n\nNår mennesker mødes, opstår der noget særligt. Når forskellige udtryk, personligheder og passioner smelter sammen, skabes der en energi, som rækker langt ud over det, den enkelte kan skabe alene.\nAMPLIFY handler om netop dét.\nOm styrken i fællesskabet, om at inspirere hinanden, løfte hinanden og give plads til hinandens forskelligheder. For det er i mødet mellem mennesker, at nye idéer opstår, grænser flyttes, og noget helt unikt tager form.\nFlere universer. Én fælles passion. En samlet kraft, der vokser, hver gang vi løfter i flok.\nVi skaber ikke bare noget sammen. Vi forstærker hinanden.\nAMPLIFY",
+      "url": "https://billetto.dk/e/amplify-billetter-2102698?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/amplify-billetter-2102698?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/xry9erbwoizbpzicalyk9p8pyy3l?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=0%2C652%2C941%2C529&s=d9fd2046ecd197d92e664b009d279c5f",
+      "availability": true,
+      "organiser": {
+        "id": 4354906,
+        "name": "Brøndby Idrætsefterskole"
+      },
+      "minimum_price": {
+        "amount_in_cents": 100,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "performing_arts",
+        "category_localized": "Optræden & Visuel Kunst",
+        "subcategory": "dance",
+        "subcategory_localized": "Dans",
+        "type": "concert",
+        "type_localized": "Koncert, Forestilling, Opvisning"
+      },
+      "location": {
+        "location_name": "Kulturhuset Kilden",
+        "address_line": "Nygårds Pl. 31 ",
+        "address_line_2": null,
+        "city": "Brøndbyøster",
+        "postal_code": "2605",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Hovedstaden",
+        "subregion": "Københavns omegn",
+        "coordinates": {
+          "latitude": 55.6665,
+          "longitude": 12.4394
+        }
+      },
+      "startdate": "2027-03-19T17:00:00Z",
+      "enddate": "2027-03-19T18:30:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
+      "id": "2102650",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "Wrestling i Odense ",
+      "description": "Gør dig klar til en aften fyldt med spænding, når Dansk Pro Wrestling præsenterer 'Wrestling i Odense'! Den 23. januar 2027 kl. 18:00 vil KKIC.dk blive forvandlet til en arena af råstyrke og fænomener, der vil efterlade dig i ren forundring.\nDette spektakulære show er en del af performancekunstens verden, hvor kæmpere indtager scenen med energi, teknik og en stærk vilje til at besejre deres modstander. Det handler ikke kun om kampe i ringen, men også om en uovertruffen oplevelse af atletisk kunst og drama, der vil holde dig på kanten af din plads. \nMed billetter til en pris på kun DKK 200,00, har du chancen for at være en del af denne ekstraordinære aften, hvor underholdningens skuespil og live drama gør det til en must-see begivenhed. Gå ikke glip af chancen for at se professionelle brydere i aktion, oplev den intense atmosfære, og mærk spændingen på egen hånd.\nSørg for at få dine billetter nu og indstil dig på en uforglemmelig aften, hvor både adrenalinen og energiniveauet vil være højere end nogensinde før!",
+      "url": "https://billetto.dk/e/wrestling-i-odense-billetter-2102650?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/wrestling-i-odense-billetter-2102650?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/53g8sqgwggojhi0uvhp8z3a0cooa?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=5%2C0%2C1365%2C768&s=e7b9447d6736f3d016da49194b89d55c",
+      "availability": true,
+      "organiser": {
+        "id": 4644248,
+        "name": "Dansk Pro Wrestling "
+      },
+      "minimum_price": {
+        "amount_in_cents": 200,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "performing_arts",
+        "category_localized": "Optræden & Visuel Kunst",
+        "subcategory": "show",
+        "subcategory_localized": "Show",
+        "type": "appearance",
+        "type_localized": "Optræden, Signering"
+      },
+      "location": {
+        "location_name": "KKIC.dk",
+        "address_line": "Præstevej 12",
+        "address_line_2": null,
+        "city": "Odense",
+        "postal_code": "5210",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Syddanmark",
+        "subregion": "Fyn",
+        "coordinates": {
+          "latitude": 55.4215,
+          "longitude": 10.2672
+        }
+      },
+      "startdate": "2027-01-23T17:00:00Z",
+      "enddate": "2027-01-23T18:15:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
+      "id": "2102632",
+      "object": "public_event",
+      "kind": "scheduled",
+      "state": "published",
+      "title": "Jeg er bange for hundemad",
+      "description": "»Jeg er bange for hundemad«\nJeg er bange for at sige det forkerte.\nJeg er bange for at købe det forkerte.\nJeg er bange for at træffe det forkerte livsvalg.\nMen hvad er du bange for?\nTræd ind i et absurd og tankevækkende univers, der sætter lup på\nde følelser og tanker, der melder sig, når vi skal vælge. »Jeg er\nbange for hundemad« er en ærlig, skæv og nærværende forestil-\nling, der rammer lige i mellemgulvet - og får dig til at føle dig set\ni din egen beslutningsangst.",
+      "url": "https://billetto.dk/e/jeg-er-bange-for-hundemad-billetter-2102632?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/jeg-er-bange-for-hundemad-billetter-2102632?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/dxh9hjp0x4d49kndtbahk2zkx1cs?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=0%2C53%2C2048%2C1152&s=f777d52146b222285698841fb08544e4",
+      "availability": true,
+      "organiser": {
+        "id": 5072775,
+        "name": "Rosenteatret"
+      },
+      "minimum_price": {
+        "amount_in_cents": 75,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "performing_arts",
+        "category_localized": "Optræden & Visuel Kunst",
+        "subcategory": "theatre",
+        "subcategory_localized": "Teater",
+        "type": "concert",
+        "type_localized": "Koncert, Forestilling, Opvisning"
+      },
+      "location": {
+        "location_name": "",
+        "address_line": "Teatertorvet 1",
+        "address_line_2": null,
+        "city": "Aarhus",
+        "postal_code": "8000",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Midtjylland",
+        "subregion": "Østjylland",
+        "coordinates": {
+          "latitude": 56.1581,
+          "longitude": 10.2106
+        }
+      },
+      "startdate": "2027-02-05T18:30:00Z",
+      "enddate": "2027-02-14T20:00:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
+      "id": "2102618",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "Jul i København gennem tiderne",
+      "description": "Julen i København har altid været noget specielt. Måske især udødeliggjort af bogen \"Peters Jul\", om en københavnsk borgerfamilies jul i slutningen af 1800-tallet.Hvordan holdt man jul før i tiden? Og hvor stammer de mange juletraditioner fra?Vi skal høre om byens første juletræ, om julesange og julesalmer, julemad, juleudsmykning, julelege, julefrokoster, julevisitter, julegaver, julekalendere, kirker, forretninger, gløgg, julemænd og engle - og hvordan en københavner-jul blev holdt, af fattig og af rig, fra middelalderen til i dag.Kom med en tur rundt i byens hyggelige juleudsmykkede gader, der undervejs vil blive oplyst af de mange lys.For som Peter Faber skrev :\"Lygten tændes klokken fire alt, det skal være aften med gevalt.\"Vi begnyder og slutter turen foran Rundetårns indgang, og slutter ved Rådhuspladsen.Fortæller: Byhistoriker Finn William LarsenVarighed: 1.5 timerPris: 125 kroner\n",
+      "url": "https://billetto.dk/e/jul-i-kobenhavn-gennem-tiderne-billetter-2102618?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/jul-i-kobenhavn-gennem-tiderne-billetter-2102618?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/bsAj3RsbVfRn9dPYrHhJQJAJ?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=-80%2C180%2C720%2C300&s=32a37b703577355163068c656ec454e6",
+      "availability": true,
+      "organiser": {
+        "id": 1473216,
+        "name": "Gengangeren"
+      },
+      "minimum_price": {
+        "amount_in_cents": 125,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "seasonal",
+        "category_localized": "Årstider & Højtider",
+        "subcategory": "other",
+        "subcategory_localized": "Uklassificeret",
+        "type": "other",
+        "type_localized": "Uklassificeret"
+      },
+      "location": {
+        "location_name": "",
+        "address_line": "Rundetårn (ved Tycho Brahe-busten)",
+        "address_line_2": null,
+        "city": "København",
+        "postal_code": "1150",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Hovedstaden",
+        "subregion": "Byen København",
+        "coordinates": {
+          "latitude": 55.6813,
+          "longitude": 12.5757
+        }
+      },
+      "startdate": "2026-12-12T14:00:00Z",
+      "enddate": "2026-12-12T15:30:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
+      "id": "2102608",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "Vi hylder 'Bamse'",
+      "description": "7. februar 2027 ville Bamse være fyldt 80 år. \nDet fejrer vi på selve dagen med en hyldest til én af Danmarks mest populære sangere og entertainere. \nMed sine sjove tekster, varme stemme og pumpende bas kunne Bamse og hans venner sætte gang i enhver fest, og sangene er stadig meget efterspurgte live.\nKom og skrål med på I en lille båd der gynger, Vimmersvej, Vil du danse med mig, Jeg har kun tre tænder, Hvornår går Louise til bal, Kongens Have og mange andre af Bamses fede hits. \nDer bliver også plads til nogle af hans smukke engelske fortolkninger som fx Have I told you lately. Derudover klassikere af bl.a. Kim Larsen og John Mogensen.\nSå der bliver fest med fællessang i Metronomen på Bamses 80 års dag.\nMusikken og historierne om Bamse leveres af Jan Kjær Andersen, en dreven sanger, guitarist og entertainer, der med 80 gigs om året turnerer rundt i Danmark, Tyskland og Ungarn. Jan vil også synge nogle af sine egne skønne sange, der passer ind.\nHyldestkoncerten gentages andre steder i Danmark i løbet af 2027, bl.a. i Frederiksværk 16. april kl. 16 på Karl E. \nKoncerten var to timer med en pause, hvor du kan møde nye mennesker og nyde gratis vin, øl og vand.\nKjaerAndersen.com",
+      "url": "https://billetto.dk/e/vi-hylder-bamse-billetter-2102608?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/vi-hylder-bamse-billetter-2102608?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/is11w1rie5ik37zta2qay5u0pjbf?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=0%2C58%2C4131%2C2324&s=3de1ef7ebe1e025208253a2563dca30e",
+      "availability": true,
+      "organiser": {
+        "id": 3463504,
+        "name": ""
+      },
+      "minimum_price": {
+        "amount_in_cents": 120,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "music",
+        "category_localized": "Musik",
+        "subcategory": "pop",
+        "subcategory_localized": "Pop",
+        "type": "concert",
+        "type_localized": "Koncert, Forestilling, Opvisning"
+      },
+      "location": {
+        "location_name": "Metronomen",
+        "address_line": "Godthåbsvej 33",
+        "address_line_2": null,
+        "city": "Frederiksberg",
+        "postal_code": "2000",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Hovedstaden",
+        "subregion": "Byen København",
+        "coordinates": {
+          "latitude": 55.6861,
+          "longitude": 12.5334
+        }
+      },
+      "startdate": "2027-02-07T18:00:00Z",
+      "enddate": "2027-02-07T20:00:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
+      "id": "2102606",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "Koncert med AÑÁ International Ensemble 2026",
+      "description": "Vi er stolte af at præsentere topprofessionelle samlet i AÑÁ International Ensemble 2026.",
+      "url": "https://billetto.dk/e/koncert-med-ana-international-ensemble-2026-billetter-2102606?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/koncert-med-ana-international-ensemble-2026-billetter-2102606?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/75d9d9mt03p58ii29hmbbqt3qcr0?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=0%2C0%2C1920%2C1080&s=79735bab969cdb45ebf7b25933628f5c",
+      "availability": true,
+      "organiser": {
+        "id": 7180210,
+        "name": "Waves up North"
+      },
+      "minimum_price": {
+        "amount_in_cents": 75,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "music",
+        "category_localized": "Musik",
+        "subcategory": "classical",
+        "subcategory_localized": "Klassisk",
+        "type": "concert",
+        "type_localized": "Koncert, Forestilling, Opvisning"
+      },
+      "location": {
+        "location_name": "Nørresundby Gl. Rådhus",
+        "address_line": "Torvet 5",
+        "address_line_2": null,
+        "city": "Nørresundby",
+        "postal_code": "9400",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Nordjylland",
+        "subregion": "Nordjylland",
+        "coordinates": {
+          "latitude": 57.059,
+          "longitude": 9.9231
+        }
+      },
+      "startdate": "2026-12-06T15:00:00Z",
+      "enddate": "2026-12-06T17:00:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
+      "id": "2102603",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "NADA cafe",
+      "description": "Trænger du til en pause midt i travlheden, så kom til NADA cafe,  som arrangeret af Zenja. Denne særlige begivenhed finder sted den 14. december 2026 kl. 17:00 i det i hyggelige omgivelser hos ZenCorner. For kun 100 DKK får du adgang til en unik oplevelse, der kombinerer meditation og velvære med en social og afslappet atmosfære.\nNADA er øreakupunktur, hvor du får 5 små sterile nåle i hvert øre. du skal sidde med nålene i 45 minutter, medens du kan nyde en skøn kop te.\nNADA hjælper blandt andet på stress, tankemylder, indre uro, ADHD, smerter og meget mere.\nInden vi starter fortæller Zenja kort om NADA. Når nålene er kommet i, får du en kort meditation, efterfulgt af roligt musik.\n\nSikre dig din plads i dag og tag det første skridt mod en mere balanceret hverdag. ZenCorner venter på at byde dig velkommen!\nVigtigt at du ikke har drukket kaffe 1.-2 timer før vi starter.",
+      "url": "https://billetto.dk/e/nada-cafe-billetter-2102603?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/nada-cafe-billetter-2102603?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://images.unsplash.com/photo-1708448216642-8eebe99dd9c2?ixid=M3wzNDYzN3wwfDF8c2VhcmNofDd8fGtsaXBwZXxlbnwwfDB8fHwxNzk1ODA0OTgyfDA&ixlib=rb-4.1.0&auto=compress%2Cformat&fit=crop&h=675&rect=0%2C287%2C5503%2C3095&w=1200",
+      "availability": true,
+      "organiser": {
+        "id": 2758611,
+        "name": "Zenja Lone Katerina Nellemann"
+      },
+      "minimum_price": {
+        "amount_in_cents": 100,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "health_wellness",
+        "category_localized": "Helse & Wellness",
+        "subcategory": "meditation",
+        "subcategory_localized": "Meditation",
+        "type": "other",
+        "type_localized": "Uklassificeret"
+      },
+      "location": {
+        "location_name": "ZenCorner",
+        "address_line": "Gavnøvænget 46",
+        "address_line_2": null,
+        "city": "Skærbæk",
+        "postal_code": "7000",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Syddanmark",
+        "subregion": "Sydjylland",
+        "coordinates": {
+          "latitude": 55.5234,
+          "longitude": 9.644
+        }
+      },
+      "startdate": "2026-12-14T16:00:00Z",
+      "enddate": "2026-12-14T18:00:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
+      "id": "2102596",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "Grill og Grin i Fuglebjerg Forsamlingshus",
+      "description": "Grill og grin garanteres – kom til en aften, der næres af både skæg og smag!",
+      "url": "https://billetto.dk/e/grill-og-grin-i-fuglebjerg-forsamlingshus-billetter-2102596?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/grill-og-grin-i-fuglebjerg-forsamlingshus-billetter-2102596?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/eud1eaxk27lp59avy99oob00lvm6?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=99%2C0%2C1577%2C887&s=3263a08feca51d2fbbdac47e94b595d7",
+      "availability": true,
+      "organiser": {
+        "id": 939937,
+        "name": "Grill-Bassen / Fuglebjerg Forsamlingshus /Slotsbjergby Forsamlingshus"
+      },
+      "minimum_price": {
+        "amount_in_cents": 200,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "film_media",
+        "category_localized": "Film, medier og tv",
+        "subcategory": "comedy",
+        "subcategory_localized": "Comedy",
+        "type": "dinner",
+        "type_localized": "Smagning, Middag, Fællesspisning, Galla"
+      },
+      "location": {
+        "location_name": "Fuglebjerg forsamlinghus",
+        "address_line": "Lundevej 8",
+        "address_line_2": null,
+        "city": "Fuglebjerg",
+        "postal_code": "4250",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Sjælland",
+        "subregion": "Vest- og Sydsjælland",
+        "coordinates": {
+          "latitude": 55.3068,
+          "longitude": 11.5488
+        }
+      },
+      "startdate": "2027-02-05T16:30:00Z",
+      "enddate": "2027-02-05T21:00:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    }
+  ],
+  "has_more": true,
+  "total": 1088,
+  "url": "https://billetto.dk/api/v3/public/events?limit=10",
+  "next_url": "https://billetto.dk/api/v3/public/events?after=2102596&limit=10"
+}

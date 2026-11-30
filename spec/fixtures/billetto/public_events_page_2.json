@@ -1,0 +1,570 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "2102595",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "Grill og Grin i Slotsbjergby Forsamlingshus",
+      "description": "Få maven og lattermusklerne mætte – sikr dig billetter til \"Grill og Grin\" nu!",
+      "url": "https://billetto.dk/e/grill-og-grin-i-slotsbjergby-forsamlingshus-billetter-2102595?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/grill-og-grin-i-slotsbjergby-forsamlingshus-billetter-2102595?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/eud1eaxk27lp59avy99oob00lvm6?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=99%2C0%2C1577%2C887&s=3263a08feca51d2fbbdac47e94b595d7",
+      "availability": true,
+      "organiser": {
+        "id": 939937,
+        "name": "Grill-Bassen / Fuglebjerg Forsamlingshus /Slotsbjergby Forsamlingshus"
+      },
+      "minimum_price": {
+        "amount_in_cents": 200,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "film_media",
+        "category_localized": "Film, medier og tv",
+        "subcategory": "comedy",
+        "subcategory_localized": "Comedy",
+        "type": "dinner",
+        "type_localized": "Smagning, Middag, Fællesspisning, Galla"
+      },
+      "location": {
+        "location_name": "Slotsbjergby forsamlinghus",
+        "address_line": "Slots Bjergbyvej 42",
+        "address_line_2": null,
+        "city": "Slots Bjergby",
+        "postal_code": "4200",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Sjælland",
+        "subregion": "Vest- og Sydsjælland",
+        "coordinates": {
+          "latitude": 55.3724,
+          "longitude": 11.3368
+        }
+      },
+      "startdate": "2027-03-12T16:30:00Z",
+      "enddate": "2027-03-12T21:00:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
+      "id": "2102560",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "JuleMingle i Holbæk 25+ år",
+      "description": "Mød andre singler til vores JuleMingle i Holbæk\n\nVi har skabt de perfekte rammer for, at du kan møde nye mennesker på en afslappet og sjov måde, når vi afholder JuleMingle med hygge og pakkeleg i Holbæk for singler fra 25 år og opefter. Uanset om du leder efter den store kærlighed eller bare en hyggelig eftermiddag med andre singler, så er der plads til dig her.\n\nHvad kan du glæde dig til?\nEn varm velkomst: Du vil blive mødt af en smilende vært, der viser dig hvor du skal starte ud med at sidde. Du vil blive placeret ved et bord med singler omkring din egen alder og med en god kønsfordeling. (Du vælger din aldersgruppe og køn ved billetkøb.)\nVi hjælper mingling på vej: Du skal ikke bekymre dig om at stå i et hjørne. Vores værter sørger for at rokere rundt på folk i løbet af eftermiddagen, så du helt naturligt kommer til at tale med mange forskellige ansigter.\nSpil og samtaler: Der vil være hyggelige spil tilgængelige under eventet, så I kan samles om et spil ved bordet, hvis I har lyst. Der er også samtalekort til at starte de gode samtaler.\n\nPakkeleg: Vi slutter eftermiddagen af med en hyggelig omgang pakkeleg med særlige SingleNordic-regler. Her handler det nemlig om at give gaver til hinanden fremfor at stjæle dem til sig selv. Måske du får muligheden for at give en gave til én, som du synes er sød ;) Vi sørger for pakkerne - du skal bare medbringe dit gode humør.\n\nGør det nemt at ses igen: Har du fundet en, der har fanget din interesse? Vi har lagt særlige SingleNordic-visitkort frem, så du hurtigt kan skrive dine oplysninger og give dem til en, du synes er sød.\n\n\n\nVed udsolgt: Husk at du kan skrive dig på venteliste, hvis der er udsolgt i din kategori. Så modtager du en mail, hvis der kommer flere ledige billetter. Vi tilføjer løbende billetter i takt med at der bliver fyldt ud ved begge køn i de forskellige aldersgrupper, for at sikre en god kønsfordeling. \nDu kan få besked om nye single events i dit område ved at tilmelde sig Eventlisten på SingleNordic.dk\n\n\nVigtig information og betingelser:\n- OBS: Dette event er kun for singler med en alder fra 25 år og opefter.\n- Du SKAL være i aldersgruppen for at deltage. Vi forbeholder os retten til at spørge om ID og afvise din deltagelse, hvis du ikke er i aldersgruppen. Din billet refunderes ikke.\n- Tilmelding er bindende og der tilbydes ikke refundering af billetter ved afbud eller sygdom. Vi henviser til at Billetto tilbyder afbestillingsforsikring. Giv os venligst besked ved afbud.\n- Dørene åbner en halv time før eventstart.\n- Vi tillader engelsktalende deltagere til dette event.\n- Kontakt os venligst på info@singlenordic.dk i tilfælde af afbud.\n- Hvis billetten gives eller sælges videre SKAL personen, der modtager billetten være af samme køn og aldersgruppe som den oprindelige billetkøber.\n- Vi refunderer billetten inklusiv gebyr i tilfælde af aflysning af eventet.\n- Det er ikke tilladt at tage billeder, video eller lignende til vores events. SingleNordic benytter ikke billeder/video af deltagere fra vores events, medmindre det klart og tydeligt indgår i eventbeskrivelsen (meget sjældent).\n- Du må ikke indtage egne medbragte mad- og drikkevarer til eventet. Drikkevarer købes på stedet.\n\nENGLISH:Meet Other Singles at Our Christmas Mingle in Holbæk\nWe have created the perfect setting for you to meet new people in a relaxed and fun way when we host our Christmas Mingle with festive cosiness and a traditional Christmas gift game in Holbæk for singles aged 25 and over. Whether you are looking for true love or simply a cosy afternoon with other singles, there is a place for you here.\nWhat can you look forward to?\nA warm welcome: You will be greeted by a smiling host who will show you where to start by taking a seat. You will be seated at a table with singles around your own age and with a good gender balance. (You choose your age group and gender when purchasing your ticket.)\nWe'll help get the mingling started: You don't have to worry about standing alone in a corner. Our hosts will make sure to move people around throughout the afternoon, so you naturally get the chance to talk to lots of different people.\nGames and conversations: There will be fun games available throughout the event, so you can gather around a game at your table if you feel like it. There will also be conversation cards to help get the conversations flowing.\nChristmas gift game: We'll end the afternoon with a fun Christmas gift game featuring special SingleNordic rules. The idea is to give gifts to each other rather than steal them for yourself. Perhaps you'll get the chance to give a gift to someone you find cute ;) We'll provide the presents – all you need to bring is your good mood.\nMake it easy to meet again: Have you met someone who has caught your interest? We've prepared special SingleNordic business cards, so you can quickly write down your contact details and give them to someone you find cute.\n\nIf the event is sold out: Remember that you can sign up for the waiting list if...",
+      "url": "https://billetto.dk/e/julemingle-i-holbaek-25-ar-billetter-2102560?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/julemingle-i-holbaek-25-ar-billetter-2102560?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/tx89m4e5e619jaejjod34x3s0qcw?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=0%2C602%2C1414%2C795&s=aac377d5b191040806edbf6090cb3258",
+      "availability": true,
+      "organiser": {
+        "id": 6567852,
+        "name": "SingleNordic"
+      },
+      "minimum_price": {
+        "amount_in_cents": 150,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "lifestyle",
+        "category_localized": "Bolig & Livsstil",
+        "subcategory": "dating",
+        "subcategory_localized": "Dating",
+        "type": "party",
+        "type_localized": "Fest, Social Sammenkomst"
+      },
+      "location": {
+        "location_name": "SOHO Food-Lounge-Music",
+        "address_line": "Kanalstræde 14",
+        "address_line_2": null,
+        "city": "Holbæk",
+        "postal_code": "4300",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Sjælland",
+        "subregion": "Vest- og Sydsjælland",
+        "coordinates": {
+          "latitude": 55.7206,
+          "longitude": 11.7137
+        }
+      },
+      "startdate": "2026-12-27T12:00:00Z",
+      "enddate": "2026-12-27T15:00:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
+      "id": "2102482",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "Vild mad i Klampenborg - sanketur inkl. vilde snacks",
+      "description": "Tag med på sanketur ved Strandmøllen i Klampenborg, og lær om naturens vilde spisekammer.\nVi skal på tur ved strand og skov, og finde lækre spiselige råvarer, som kan berige ethvert måltid med grøn elegance og smag.Se hvordan du finder og genkender danske vilde urter, og bliv klogere på hvordan de kan bruges både til hverdag og på Michelinniveau.\nSom afslutning på turen byder vi på små, lækre snacks fra naturens spisekammer.\nTurens guide, Klara Rask er uddannet biolog og har over 10 års erfaring som vild mad underviser. Hun arbejder til daglig som professionel sanker og leverer vilde urter og svampe til københavnske toprestauranter som Alchemist, Geranium og Fiskebaren.PRAKTISK INFORMATION:\nVarighed: 2 timer (cirka)\nMedbring:\nPraktisk fodtøjKurvNotesbog og blyantLille kniv/saksHandskerPlastikposer og beholdereDrikkevand\n\nMødested: På græsplænen ved Tycho Brahe Monumentet\nTransport/Parkering:Der er gratis parkering ved Strandmøllekroen, men der kan være rift om pladserne i weekenden. Alternativt er der et par pladser langs strandvejen på den anden side. Kommer man med offentlig transport, kan man enten cykle eller tage bussen fra Klampenborg Station på cirka 10 min. \n\nBørnebillet:Børn mellem 5-13 år er velkomne ved køb af børnebillet til 100 DKK. Turen er desværre ikke egnet til barnevogn på hele ruten, så spørg på forhånd, hvis du gerne vil tage en vogn med.\n\n",
+      "url": "https://billetto.dk/e/vild-mad-i-klampenborg-sanketur-inkl-vilde-snacks-billetter-2102482?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/vild-mad-i-klampenborg-sanketur-inkl-vilde-snacks-billetter-2102482?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/0h8i6r17vj3ja3df5d14vuq7kywl?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=0%2C1373%2C3024%2C1701&s=4eb95680c0b6274fa1dbea4769ce5958",
+      "availability": true,
+      "organiser": {
+        "id": 3092153,
+        "name": "Vilde Råvarer"
+      },
+      "minimum_price": {
+        "amount_in_cents": 100,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "food_drink",
+        "category_localized": "Mad & Drikke",
+        "subcategory": "food",
+        "subcategory_localized": "Mad",
+        "type": "class_training",
+        "type_localized": "Kursus, Workshop, Træning"
+      },
+      "location": {
+        "location_name": "Græsplænen ved \"Tycho Brahe Monument\"",
+        "address_line": "Strandvejen 808",
+        "address_line_2": null,
+        "city": "Lyngby-Taarbæk",
+        "postal_code": "2930",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Hovedstaden",
+        "subregion": "Københavns omegn",
+        "coordinates": {
+          "latitude": 55.8065,
+          "longitude": 12.5829
+        }
+      },
+      "startdate": "2027-06-05T08:00:00Z",
+      "enddate": "2027-06-05T10:00:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
+      "id": "2102450",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "Julefrokostjazz på Damms Gård, Felsted",
+      "description": "Julefrokostjazz på Damms Gård, Felsted er også kendt som \"den lille julefrokost\". Der køres med 4 små retter; Sild og æg, Hvidkål m. frikadeller, grønlangkål m. pølse og til slut risalamande m. mandel. Efter maden fortsætter vi med glad juleswing og jazz leveret af de helt fantastiske Jumpin' Jacks. De vil guide os gennem en samling af danskpop, swing og glade julemelodier. Kom glad og nyd en dejlig afslappet aften.",
+      "url": "https://billetto.dk/e/julefrokostjazz-pa-damms-gard-felsted-billetter-2102450?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/julefrokostjazz-pa-damms-gard-felsted-billetter-2102450?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/hqg5y3jelt1njvzk6uv0kou9gaue?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=0%2C64%2C2560%2C1440&s=8e3ded305222c05688f3faa3d8df9d5a",
+      "availability": true,
+      "organiser": {
+        "id": 1987226,
+        "name": "Koncerter på Damms Gård"
+      },
+      "minimum_price": {
+        "amount_in_cents": 250,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "music",
+        "category_localized": "Musik",
+        "subcategory": "live",
+        "subcategory_localized": "Live",
+        "type": "concert",
+        "type_localized": "Koncert, Forestilling, Opvisning"
+      },
+      "location": {
+        "location_name": "Medborgerhuset Damms Gård",
+        "address_line": "Gråstenvej 12",
+        "address_line_2": null,
+        "city": "Felsted",
+        "postal_code": "6200",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Syddanmark",
+        "subregion": "Sydjylland",
+        "coordinates": {
+          "latitude": 54.9792,
+          "longitude": 9.5049
+        }
+      },
+      "startdate": "2026-12-04T17:00:00Z",
+      "enddate": "2026-12-04T21:20:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
+      "id": "2102447",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "Julejazz m Jumpin' Jacks",
+      "description": "Der er lagt op til fest og glade dage, når Jumpin' Jacks spiller op til julebal i nisseland hos Koncerter på Damms Gård, Felsted. En dejlig blanding af dansktop, swing og julejazz. Kom glad og få en fornøjelig aften.",
+      "url": "https://billetto.dk/e/julejazz-m-jumpin-jacks-billetter-2102447?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/julejazz-m-jumpin-jacks-billetter-2102447?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/ddrfq4pa6p6o2eoxducvzndu7t3x?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=0%2C32%2C2560%2C1440&s=9d08f2d319135478207e22b51b2bde8e",
+      "availability": true,
+      "organiser": {
+        "id": 1987226,
+        "name": "Koncerter på Damms Gård"
+      },
+      "minimum_price": {
+        "amount_in_cents": 200,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "music",
+        "category_localized": "Musik",
+        "subcategory": "blues_jazz",
+        "subcategory_localized": "Jazz",
+        "type": "concert",
+        "type_localized": "Koncert, Forestilling, Opvisning"
+      },
+      "location": {
+        "location_name": "Medborgerhuset Damms Gård",
+        "address_line": "Gråstenvej 12",
+        "address_line_2": null,
+        "city": "Felsted",
+        "postal_code": "6200",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Syddanmark",
+        "subregion": "Sydjylland",
+        "coordinates": {
+          "latitude": 54.9792,
+          "longitude": 9.5049
+        }
+      },
+      "startdate": "2026-12-04T17:00:00Z",
+      "enddate": "2026-12-04T21:20:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
+      "id": "2102378",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "Grin dig til en skarpere hjerne",
+      "description": "Kan man blive klogere på sin hjerne, mens man griner og har det sjovt?\nKan du grine dig til en skarpere hjerne? To sjove timer med hjernefitness, hjernesundhed, bevægelse og masser af grin! Kan man blive klogere på sin hjerne, mens man griner og har det sjovt?\nGlæd dig til to anderledes, inspirerende og underholdende timer, hvor vi kombinerer den nyeste viden om hjernesundhed med sjove øvelser, der udfordrer både hjernen og kroppen.Du får ikke bare viden, du kan bruge i hverdagen. Du får også lov til at mærke på egen krop, hvad der sker, når hjernen bliver udfordret på nye og overraskende måder.Og vi tør godt love, at der bliver noget at grine af undervejs!Hvad kan du glæde dig til?HJERNE*KRAM - giv din hjerne de bedste betingelserFarmaceut og foredragsholder Helle Egebjerg Andersen fra YOUbuilding giver dig en inspirerende og letforståelig introduktion til, hvordan du selv kan passe bedre på din hjerne.Du bliver blandt andet klogere på:\nHvad din hjerne har brug for, hvis du gerne vil bevare energi, hukommelse og mentalt overskud.Hvorfor mad, søvn, bevægelse og sociale relationer spiller en vigtig rolle for din hjernes sundhed.Hvordan små ændringer i hverdagen kan gøre en stor forskel - både nu og på længere sigt.\nDu får konkrete tips, som er nemme at huske og tage med hjem.HJERNEFITNESS - når hjernen og kroppen skal samarbejde:DIF Diplom træner og foredragsholder Jesper Breum fra Global Sport Events tager dig med ind i en verden af sjove, overraskende og til tider drilske koordinationsøvelser.Her skal hjernen og kroppen pludselig samarbejde på måder, de måske ikke er helt vant til!Du kommer til at opleve:\nSjove øvelser, der udfordrer din koncentration og koordination.Hvor overraskende svært det kan være at få arme, ben og hjerne til at gøre det, du gerne vil.Hvordan bevægelse, leg og fællesskab kan gøre hjernetræning til en fornøjelse.Hvor befriende det er at grine sammen, når tingene ikke går helt som planlagt.\nDu behøver hverken være i god form, have god koordination eller kunne huske en masse. Tværtimod!Alle kan være med, og det handler hverken om at være hurtigst eller dygtigst.Det handler om at udfordre sig selv, være nysgerrig og have det sjovt sammen med andre.To timer, der både giver stof til eftertanke og smil på læbenVi tror på, at det skal være sjovt at passe på sin hjerne.Derfor har vi skabt en workshop, hvor du ikke bare sidder stille og lytter, men selv bliver en aktiv del af oplevelsen.Du går hjem med ny viden, inspiration til gode hjernevaner og forhåbentlig ømme lattermuskler.Tag gerne din partner, en ven eller veninde med - så har I også noget at grine af bagefter!Læs mere på hjemmesiderne:https://www.youbuilding.dk/oghttps://globalsportevents.dk/hjernefitness-bevaegelse/\nBilledet er AIgenereret",
+      "url": "https://billetto.dk/e/grin-dig-til-en-skarpere-hjerne-billetter-2102378?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/grin-dig-til-en-skarpere-hjerne-billetter-2102378?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/nt38t5q6uleuq2113l5sfr8t90qk?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=0%2C0%2C1672%2C941&s=f3df9ec65482baefa2e76c5b7ef68521",
+      "availability": true,
+      "organiser": {
+        "id": 3811392,
+        "name": "Helle Egebjerg Andersen * YOUbuilding"
+      },
+      "minimum_price": {
+        "amount_in_cents": 150,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "health_wellness",
+        "category_localized": "Helse & Wellness",
+        "subcategory": "mental_health",
+        "subcategory_localized": "Mental Sundhed",
+        "type": "seminar",
+        "type_localized": "Seminar, Foredrag"
+      },
+      "location": {
+        "location_name": "Vaskeriet",
+        "address_line": "Karoline Ebbesens Plads",
+        "address_line_2": null,
+        "city": "Roskilde",
+        "postal_code": "4000",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Sjælland",
+        "subregion": "Østsjælland",
+        "coordinates": {
+          "latitude": 55.6419,
+          "longitude": 12.0878
+        }
+      },
+      "startdate": "2027-01-23T10:00:00Z",
+      "enddate": "2027-01-23T12:30:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
+      "id": "2102376",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "The Christmas that kept on Giving",
+      "description": "Kom og oplev en julemiddag fyldt med overraskelser og glæde i år! 🎄✨",
+      "url": "https://billetto.dk/e/the-christmas-that-kept-on-giving-billetter-2102376?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/the-christmas-that-kept-on-giving-billetter-2102376?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/wof8lt71br5s0pb4f89847kcs9ya?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=0%2C28%2C1529%2C860&s=9ff5f339388cf18ab70d49c20d7afcec",
+      "availability": true,
+      "organiser": {
+        "id": 4961396,
+        "name": "Gryde"
+      },
+      "minimum_price": {
+        "amount_in_cents": 0,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "food_drink",
+        "category_localized": "Mad & Drikke",
+        "subcategory": "food",
+        "subcategory_localized": "Mad",
+        "type": "dinner",
+        "type_localized": "Smagning, Middag, Fællesspisning, Galla"
+      },
+      "location": {
+        "location_name": "Kafa X",
+        "address_line": "Korsgade 19",
+        "address_line_2": null,
+        "city": "København",
+        "postal_code": "2200",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Hovedstaden",
+        "subregion": "Byen København",
+        "coordinates": {
+          "latitude": 55.6853,
+          "longitude": 12.5573
+        }
+      },
+      "startdate": "2026-12-18T17:00:00Z",
+      "enddate": "2027-01-08T22:00:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
+      "id": "2102366",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "Niels Nielsen & Louise Brink",
+      "description": "Louise Brink & Niels Nielsen – Klubtour\nGlæd dig til en aften med to skarpe komikere, når Louise Brink og Niels Nielsen tager på klubtour!\nLouise Brink leverer kæk, ufiltreret humor med masser af selvironi og er af Soundvenue fremhævet som en af fem unge danske standupkomikere, du skal opleve hurtigst muligt.\nNiels Nielsen byder på underspillet humor, præcis timing og skæve observationer. Han står bag comedy-specialen »Potpourri« og one-man-showet »Momenter af Spænding«.\nTo forskellige komiske stilarter – én aften fyldt med grin!\nBilletinfo:🎟️ Online billetsalg lukker kl. 19:30Der kan købes billetter i døren, hvis showet ikke er udsolgt.⚠️ Husk at dobbelttjekke, at du køber billet til den korrekte dato.\nPraktisk info:🕖 Døre: 19:00–19:50🎤 Showstart: 20:00⏰ Forsinket ankomst kan betyde ventetid til pausen ca. kl. 20:50📍 Indgang mod Dokk1 (ingen adgang fra parkeringspladsen)\nℹ️ Der tages forbehold for ændringer i programmet.🚫 Mad og drikke udefra er ikke tilladt",
+      "url": "https://billetto.dk/e/niels-nielsen-louise-brink-billetter-2102366?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/niels-nielsen-louise-brink-billetter-2102366?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/huzo5lg1lfnjo42hizb94rurui0n?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=0%2C0%2C1920%2C1080&s=8fcff6965afd5e3f03d9956ca74d80ab",
+      "availability": true,
+      "organiser": {
+        "id": 6058628,
+        "name": "Aarhus Comedy Club"
+      },
+      "minimum_price": {
+        "amount_in_cents": 200,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "performing_arts",
+        "category_localized": "Optræden & Visuel Kunst",
+        "subcategory": "comedy",
+        "subcategory_localized": "Comedy",
+        "type": "concert",
+        "type_localized": "Koncert, Forestilling, Opvisning"
+      },
+      "location": {
+        "location_name": "Aarhus Comedy Club",
+        "address_line": "Europaplads 16, st., tv.",
+        "address_line_2": null,
+        "city": "Aarhus C",
+        "postal_code": "8000",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Midtjylland",
+        "subregion": "Østjylland",
+        "coordinates": {
+          "latitude": 56.1522,
+          "longitude": 10.2127
+        }
+      },
+      "startdate": "2027-04-13T18:00:00Z",
+      "enddate": "2027-04-13T19:00:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
+      "id": "2102340",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "Svampetur i Jægersborg Dyrehave (EFTERÅRSFERIE)",
+      "description": "Kom med på en lærerig svampetur i Dyrehaven med biolog og sankeekspert Klara Rask fra Vilde Råvarer. \nI Dyrehaven vokser mange gamle og store træer, der giver gode betingelser for nogle af de bedste spisesvampe vi har herhjemme. \nHer er der gode chancer for at finde Karl Johan, Pigsvamp, Foranderlig Skælhat, Stor Løghat og mange flere. \n\nVi starter med en introduktion og går herefter en tur rundt i skoven. Undervejs, fortælles der om, hvad vi finder; om kendetegn, voksested, forvekslinger og tilberedning. Turen afsluttes med en grundig, fælles gennemgang af dagens fund, hvor vi sammenligner kendetegn på tværs af arterne, og hvor du får et personligt tjek af din egen svampekurv.\nTuren varer 2-3 timer og slutter samme sted som vi starter.\nAntal deltagere: Maks. 17 voksne\nMødested: Grusparkering foran skovfogedhuset på Strandmøllevej 5, 2942, Skodsborg.  \nMedbring:\n- Svampekurv og en lille skarp kniv (Obligatorisk udstyr, køb her hvis du ikke har derhjemme)\n- Praktiske sko\n- Tøj efter vejret\n\n\n\n* Svampeturen er et kursus, hvis primære formål er at gøre dig klogere og bedre forberedt til at tage på svampetur. Tid og sted er nøje planlagt, så der er gode chancer for svampefangst. Der er altid svampe at finde, men der er desværre ingen garanti for fyldte kurve. I tilfælde af voldsom tørke i perioden, vil turen muligvis blive aflyst eller rykket til en anden dato med mulighed for refusion af billettens pris (eks gebyr).\n",
+      "url": "https://billetto.dk/e/svampetur-i-jaegersborg-dyrehave-efterarsferie-billetter-2102340?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/svampetur-i-jaegersborg-dyrehave-efterarsferie-billetter-2102340?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/00xagzg3wzaprsgef96mlgt8dxbk?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=0%2C342%2C3648%2C2052&s=14f8300a353d0155f71ec0262faca9da",
+      "availability": true,
+      "organiser": {
+        "id": 3092153,
+        "name": "Vilde Råvarer"
+      },
+      "minimum_price": {
+        "amount_in_cents": 100,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "food_drink",
+        "category_localized": "Mad & Drikke",
+        "subcategory": "food",
+        "subcategory_localized": "Mad",
+        "type": "class_training",
+        "type_localized": "Kursus, Workshop, Træning"
+      },
+      "location": {
+        "location_name": "",
+        "address_line": "Strandmøllevej 5",
+        "address_line_2": null,
+        "city": "Skodsborg",
+        "postal_code": "2942",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Hovedstaden",
+        "subregion": "Nordsjælland",
+        "coordinates": {
+          "latitude": 55.8106,
+          "longitude": 12.5757
+        }
+      },
+      "startdate": "2027-10-22T08:00:00Z",
+      "enddate": "2027-10-22T11:00:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
+      "id": "2102332",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "Svampetur i Store Dyrehave",
+      "description": "Svampetur i Store Dyrehave med biolog Klara Rask\nKom med på en lærerig svampetur i Store Dyrehave med biolog og sankeekspert Klara Rask fra Vilde Råvarer.\nStore Dyrehave høre til en af de mange gode svampeskove vi har i Nordsjælland. Skoven er meget gammel og har aldrig været dyrket til landbrug, hvilket giver naturen helt særlig kvalitet. \nHer kan vi være heldige at finde Almindelig Kantarel, Tragtkantarel, Karl Johan og mange andre spisesvampe.\n\nI kommer både til at lære om spiselige, ikke-spiselige, og giftige svampe, og om hvordan man øger sine chancer for en succesfuld svampejagt.\nVi starter med en introduktion og går herefter en tur rundt i skoven. Undervejs, fortælles der om, hvad vi finder; om kendetegn, voksested, forvekslinger og tilberedning. Turen afsluttes med en grundig, fælles gennemgang af dagens fund, hvor vi sammenligner kendetegn på tværs af arterne, og hvor du får et personligt tjek af din egen svampekurv.\nTuren varer 2-3 timer og slutter samme sted som vi starter.\nAntal deltagere: Maks. 17 voksne\n\n\n\n\nMødested: Parkeringsplads på Isterødvej betegnet \"Parkering til skovtur i Hillerød\" på google maps\". \nMedbring:\n- Svampekurv og en lille skarp kniv (Obligatorisk udstyr, køb her hvis du ikke har derhjemme)\n- Praktiske sko\n- Tøj efter vejret\n\nBørn mellem 5-13 år er velkomne ved køb af børnebillet til en pris af 100 DKK. Turen er desværre ikke egnet til barnevogn.\n\n* Svampeturen er et kursus, hvis primære formål er at gøre dig klogere og bedre forberedt til at tage på svampetur. Tid og sted er nøje planlagt, så der er gode chancer for svampefangst. Der er altid svampe at finde, men der er desværre ingen garanti for fyldte kurve. I tilfælde af voldsom tørke i perioden, vil turen muligvis blive aflyst eller rykket til en anden dato med mulighed for refusion af billettens pris (eks gebyr).",
+      "url": "https://billetto.dk/e/svampetur-i-store-dyrehave-billetter-2102332?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/svampetur-i-store-dyrehave-billetter-2102332?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/1a9m3sy8rsetokp5i6d7cep7wudd?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=0%2C502%2C3648%2C2052&s=0291412fe0861b24a5df4e064657974f",
+      "availability": true,
+      "organiser": {
+        "id": 3092153,
+        "name": "Vilde Råvarer"
+      },
+      "minimum_price": {
+        "amount_in_cents": 100,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "food_drink",
+        "category_localized": "Mad & Drikke",
+        "subcategory": "food",
+        "subcategory_localized": "Mad",
+        "type": "class_training",
+        "type_localized": "Kursus, Workshop, Træning"
+      },
+      "location": {
+        "location_name": "Parkering til skovtur i Hillerød",
+        "address_line": "Isterødvejen 305",
+        "address_line_2": null,
+        "city": "Hillerød",
+        "postal_code": "3400",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Hovedstaden",
+        "subregion": "Nordsjælland",
+        "coordinates": {
+          "latitude": 55.92,
+          "longitude": 12.3803
+        }
+      },
+      "startdate": "2027-09-25T08:00:00Z",
+      "enddate": "2027-09-25T11:00:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    }
+  ],
+  "has_more": true,
+  "total": 1088,
+  "url": "https://billetto.dk/api/v3/public/events?after=2102596&limit=10",
+  "next_url": "https://billetto.dk/api/v3/public/events?after=2102332&limit=10",
+  "prev_url": "https://billetto.dk/api/v3/public/events?before=2102595&limit=10"
+}
