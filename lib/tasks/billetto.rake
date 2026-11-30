@@ -44,4 +44,16 @@ namespace :billetto do
     puts "Wrong key: HTTP #{wrong.code} #{wrong.message}"
     puts wrong.body
   end
+
+  desc "Import public events from Billetto now (runs in this process)"
+  task import: :environment do
+    totals = Catalog::SyncFromBilletto.new.call
+    puts "Billetto import finished: #{totals}"
+  end
+
+  desc "Queue a Billetto import on Sidekiq"
+  task enqueue_import: :environment do
+    ImportEventsJob.perform_later
+    puts "ImportEventsJob queued"
+  end
 end
