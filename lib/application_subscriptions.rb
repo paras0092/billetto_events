@@ -27,7 +27,7 @@ class ApplicationSubscriptions
   end
 
   def default_handlers
-    top_level_subscriptions
+    top_level_subscriptions.merge(Catalog.subscriptions)
   end
 
   def top_level_subscriptions

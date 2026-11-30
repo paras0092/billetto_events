@@ -25,13 +25,13 @@ RSpec.describe ApplicationSubscriptions do
     expect(event_store).not_to have_received(:subscribe)
   end
 
-  it "has no default handlers until modules are added" do
+  it "subscribes nothing while no module has handlers" do
     described_class.new(event_store).call
 
     expect(event_store).not_to have_received(:subscribe)
   end
 
-  it "the app boots with subscriptions wired" do
+  it "is wired into the event store when the app boots" do
     expect(Rails.configuration.event_store).to be_a(RailsEventStore::JSONClient)
   end
 end
