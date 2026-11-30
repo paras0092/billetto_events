@@ -5,24 +5,30 @@
 Every change in the app is a **command** (a request, such as "upvote this
 event") sent through the **command bus**. A command checks its rules and
 publishes **facts** (records of what happened, such as `EventUpvoted`) to Rails
-Event Store. **Handlers** react to facts in Sidekiq, after the database
-transaction commits. Pages read from **read models**, tables built from facts.
+Event Store. **Handlers** react to facts: async handlers run in Sidekiq after
+the database transaction commits, and the vote counts projection runs
+synchronously in the same transaction. Pages read from **read models**, tables
+built from facts.
 
 ## Where each concept lives
 
-| Developer's Guide concept                         | File                                                                                 |
-| ------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| Fact with `SCHEMA` and `stream_names`             | `lib/fact.rb`                                                                        |
-| `event_store.publish(fact)` without a stream name | `lib/event_store.rb`                                                                 |
-| `include EventStoreInjector`                      | `lib/event_store_injector.rb`                                                        |
-| Executable command, command handler               | `lib/command.rb`                                                                     |
-| Command bus                                       | `lib/command/bus.rb` and its steps in `lib/command/`                                 |
-| `include CommandBusInjector`                      | `lib/command_bus_injector.rb`                                                        |
-| `Handler.async(queue:)`, `subscribes_to`          | `lib/handler.rb`                                                                     |
-| `ApplicationSubscriptions`                        | `lib/application_subscriptions.rb`                                                   |
-| Event store client, RES Browser                   | `config/initializers/rails_event_store.rb`, `config/routes.rb`                       |
-| Authentication (`current_user_id`, guard)         | `app/controllers/application_controller.rb`                                          |
-| Sign-in UI (clerk-js, Stimulus)                   | `app/helpers/clerk_helper.rb`, `app/javascript/controllers/clerk_auth_controller.js` |
+| Developer's Guide concept                         | File                                                                                                 |
+| ------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| Fact with `SCHEMA` and `stream_names`             | `lib/fact.rb`                                                                                        |
+| `event_store.publish(fact)` without a stream name | `lib/event_store.rb`                                                                                 |
+| `include EventStoreInjector`                      | `lib/event_store_injector.rb`                                                                        |
+| Executable command, command handler               | `lib/command.rb`                                                                                     |
+| Command bus                                       | `lib/command/bus.rb` and its steps in `lib/command/`                                                 |
+| `include CommandBusInjector`                      | `lib/command_bus_injector.rb`                                                                        |
+| `Handler.async(queue:)`, `subscribes_to`          | `lib/handler.rb`                                                                                     |
+| `ApplicationSubscriptions`                        | `lib/application_subscriptions.rb`                                                                   |
+| Event store client, RES Browser                   | `config/initializers/rails_event_store.rb`, `config/routes.rb`                                       |
+| Authentication (`current_user_id`, guard)         | `app/controllers/application_controller.rb`                                                          |
+| Sign-in UI (clerk-js, Stimulus)                   | `app/helpers/clerk_helper.rb`, `app/javascript/controllers/clerk_auth_controller.js`                 |
+| Voting facts and stream names                     | `app/domain/voting.rb`                                                                               |
+| Vote state, rules, commands, handler              | `app/domain/voting/`                                                                                 |
+| Vote counts read model and rebuild                | `app/domain/voting/count_votes.rb`, `app/domain/voting/event_vote_count.rb`, `lib/tasks/voting.rake` |
+| Vote endpoint                                     | `app/controllers/votes_controller.rb`                                                                |
 
 ## Command bus steps
 
@@ -38,7 +44,8 @@ transaction commits. Pages read from **read models**, tables built from facts.
 
 Async handlers (`include Handler.async(queue: "low")`) run in Sidekiq only after
 the transaction commits; nothing is queued if a command rolls back. Sync handlers
-run inside the transaction and are not used for external side effects.
+run inside the transaction and are not used for external side effects. The only
+sync handler is `Voting::CountVotes`, so a vote and its count commit together.
 
 ## Billetto integration
 
@@ -121,11 +128,47 @@ Sign-in flow:
 `current_user_id` is the only place that reads the user ID, so specs stub it
 (`sign_in_as`) and a Clerk change stays in one method.
 
+## Voting
+
+Write path:
+
+    👍 button (button_to: POST with CSRF token)
+      → POST /events/:event_id/votes/:direction        (direction: up or down)
+      → VotesController       require_authentication!, rate limit, user_id from the session only
+      → command bus           Voting::Upvote / Voting::Downvote (validates that the event exists)
+      → Voting::Service
+          1. read Voting$Vote$<event>$<user>        → VoteState (vote, version)
+          2. VotePolicy.decide                      → EventUpvoted / EventDownvoted, or nothing
+          3. publish with expected_version: version, inside a savepoint
+          4. on WrongExpectedEventVersion: re-read and decide again (max 3 attempts)
+      → Voting::CountVotes (sync handler, same transaction)
+          insert the counts row if missing, then update_counters with the deltas
+
+Read path: `EventsController#index` loads a page of events, then the counts for
+those events in one query (`where(event_id: ids).index_by`). A missing row means 0 / 0.
+
+Deltas come from `previous_vote` alone:
+
+| Fact      | previous_vote | likes | dislikes |
+| --------- | ------------- | ----- | -------- |
+| Upvoted   | nil           | +1    | 0        |
+| Upvoted   | "down"        | +1    | −1       |
+| Downvoted | nil           | 0     | +1       |
+| Downvoted | "up"          | −1    | +1       |
+
+Rebuild: `bin/rails voting:rebuild_counts` locks `voting_event_vote_counts` in
+`EXCLUSIVE` mode, deletes it, reads every vote fact in order and applies the
+same `CountVotes` logic.
+
 ## Streams
 
-| Stream               | Holds                                                           |
-| -------------------- | --------------------------------------------------------------- |
-| `Catalog$Event$<id>` | `EventImported` and `EventUpdated` for one catalog event        |
-| `Catalog$Imports`    | `EventsBatchImported` for every page, and every `EventImported` |
+| Stream                                    | Holds                                                                     |
+| ----------------------------------------- | ------------------------------------------------------------------------- |
+| `Catalog$Event$<id>`                      | `EventImported` and `EventUpdated` for one catalog event                  |
+| `Catalog$Imports`                         | `EventsBatchImported` for every page, and every `EventImported`           |
+| `Voting$Vote$<event_id>$<user_id>` (main) | One user's vote history on one event; its version is the concurrency lock |
+| `Voting$Event$<event_id>` (link)          | All votes on one event                                                    |
+| `Voting$User$<user_id>` (link)            | Everything one user voted on                                              |
 
-Voting streams are added in Part 6.
+Stream names are built only in `Voting.vote_stream`, `Voting.event_stream` and
+`Voting.user_stream`.
