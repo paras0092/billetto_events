@@ -3,7 +3,7 @@
 # Wires every handler to the event store at boot (and on each reload).
 # To add a module, merge its subscriptions in default_handlers:
 #
-#   top_level_subscriptions.merge(Voting.subscriptions)
+#   top_level_subscriptions.merge(Voting.subscriptions).merge(Voting.subscriptions)
 class ApplicationSubscriptions
   def initialize(event_store, handlers: nil)
     @event_store = event_store
@@ -27,7 +27,9 @@ class ApplicationSubscriptions
   end
 
   def default_handlers
-    top_level_subscriptions.merge(Catalog.subscriptions)
+     top_level_subscriptions
+      .merge(Catalog.subscriptions)
+      .merge(Voting.subscriptions)
   end
 
   def top_level_subscriptions
