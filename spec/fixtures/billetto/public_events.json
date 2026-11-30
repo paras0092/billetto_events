@@ -2,6 +2,62 @@
   "object": "list",
   "data": [
     {
+      "id": "2102784",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "10 Years Anniversary • Hive • 30.12.26",
+      "description": "AP EVENTS — 10 YEARS ANNIVERSARY\n🎟️ FREE ENTRY & DRINKS FROM 22:00–23:00 WITH A RESERVATION TICKET!\n📅 Wednesday 30th December 2026  📍 HIVE — Skindergade 45, 1159 Copenhagen  🕙 22:00 – Late  👔 Dress to Impress  🎶 Hip Hop • R&B • Afrobeat • Reggaeton • Baile Funk\n\n\n\n\n━━━━━━━━━━━━━━━━━━\nA DECADE OF MEMORIES. ONE BIG CELEBRATION.Ten years of unforgettable nights, incredible people, and experiences that have shaped AP into what it is today. What started back in 2016 has grown into something truly special, and none of it would have been possible without the amazing community that has supported us throughout the years.And now, it's time to turn this milestone into one spectacular night!On December 30th, we're taking over HIVE for our biggest anniversary event yet, bringing together familiar faces, new connections, and the energy that has made AP nights what they are.Expect a lively atmosphere, a vibrant crowd, exciting surprises, giveaways, and plenty of moments worth remembering. We're going all out to make this an experience like no other!Whether you've been with us since day one or are joining us for the first time, there's no better occasion to experience AP. Gather your favorite people, dress your best, and let's end 2026 in style! 🥂10 YEARS IN THE MAKING. ONE NIGHT TO REMEMBER.",
+      "url": "https://billetto.dk/e/10-years-anniversary-hive-30-12-26-billetter-2102784?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/10-years-anniversary-hive-30-12-26-billetter-2102784?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/a3aj0u425cd867v64lwj634zxpgg?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=70%2C0%2C1908%2C1073&s=cd626915a5b89bb48c80f4f24f3a7ca6",
+      "availability": true,
+      "organiser": {
+        "id": 3218514,
+        "name": "AP Events"
+      },
+      "minimum_price": {
+        "amount_in_cents": 0,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "music",
+        "category_localized": "Musik",
+        "subcategory": "hiphop_rap",
+        "subcategory_localized": "Hip Hop / Rap",
+        "type": "party",
+        "type_localized": "Fest, Social Sammenkomst"
+      },
+      "location": {
+        "location_name": "Hive",
+        "address_line": "Skindergade 45",
+        "address_line_2": null,
+        "city": "København",
+        "postal_code": "1159",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Hovedstaden",
+        "subregion": "Byen København",
+        "coordinates": {
+          "latitude": 55.6786,
+          "longitude": 12.5729
+        }
+      },
+      "startdate": "2026-12-30T11:00:00Z",
+      "enddate": "2026-12-31T03:00:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
       "id": "2102745",
       "object": "public_event",
       "kind": "regular",
@@ -504,66 +560,10 @@
         "has_more": false,
         "total": 0
       }
-    },
-    {
-      "id": "2102596",
-      "object": "public_event",
-      "kind": "regular",
-      "state": "published",
-      "title": "Grill og Grin i Fuglebjerg Forsamlingshus",
-      "description": "Grill og grin garanteres – kom til en aften, der næres af både skæg og smag!",
-      "url": "https://billetto.dk/e/grill-og-grin-i-fuglebjerg-forsamlingshus-billetter-2102596?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
-      "branded_url": "https://billetto.dk/e/grill-og-grin-i-fuglebjerg-forsamlingshus-billetter-2102596?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
-      "image_link": "https://billetto.imgix.net/eud1eaxk27lp59avy99oob00lvm6?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=99%2C0%2C1577%2C887&s=3263a08feca51d2fbbdac47e94b595d7",
-      "availability": true,
-      "organiser": {
-        "id": 939937,
-        "name": "Grill-Bassen / Fuglebjerg Forsamlingshus /Slotsbjergby Forsamlingshus"
-      },
-      "minimum_price": {
-        "amount_in_cents": 200,
-        "currency": "DKK"
-      },
-      "categorization": {
-        "category": "film_media",
-        "category_localized": "Film, medier og tv",
-        "subcategory": "comedy",
-        "subcategory_localized": "Comedy",
-        "type": "dinner",
-        "type_localized": "Smagning, Middag, Fællesspisning, Galla"
-      },
-      "location": {
-        "location_name": "Fuglebjerg forsamlinghus",
-        "address_line": "Lundevej 8",
-        "address_line_2": null,
-        "city": "Fuglebjerg",
-        "postal_code": "4250",
-        "country": "Danmark",
-        "country_code": "DK",
-        "macroregion": "Danmark",
-        "region": "Sjælland",
-        "subregion": "Vest- og Sydsjælland",
-        "coordinates": {
-          "latitude": 55.3068,
-          "longitude": 11.5488
-        }
-      },
-      "startdate": "2027-02-05T16:30:00Z",
-      "enddate": "2027-02-05T21:00:00Z",
-      "organization": {
-        "id": 1,
-        "domain": "billetto.dk"
-      },
-      "headliners": {
-        "object": "list",
-        "data": [],
-        "has_more": false,
-        "total": 0
-      }
     }
   ],
   "has_more": true,
-  "total": 1088,
+  "total": 1089,
   "url": "https://billetto.dk/api/v3/public/events?limit=10",
-  "next_url": "https://billetto.dk/api/v3/public/events?after=2102596&limit=10"
+  "next_url": "https://billetto.dk/api/v3/public/events?after=2102603&limit=10"
 }

@@ -2,6 +2,62 @@
   "object": "list",
   "data": [
     {
+      "id": "2102596",
+      "object": "public_event",
+      "kind": "regular",
+      "state": "published",
+      "title": "Grill og Grin i Fuglebjerg Forsamlingshus",
+      "description": "Grill og grin garanteres – kom til en aften, der næres af både skæg og smag!",
+      "url": "https://billetto.dk/e/grill-og-grin-i-fuglebjerg-forsamlingshus-billetter-2102596?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "branded_url": "https://billetto.dk/e/grill-og-grin-i-fuglebjerg-forsamlingshus-billetter-2102596?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
+      "image_link": "https://billetto.imgix.net/eud1eaxk27lp59avy99oob00lvm6?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=99%2C0%2C1577%2C887&s=3263a08feca51d2fbbdac47e94b595d7",
+      "availability": true,
+      "organiser": {
+        "id": 939937,
+        "name": "Grill-Bassen / Fuglebjerg Forsamlingshus /Slotsbjergby Forsamlingshus"
+      },
+      "minimum_price": {
+        "amount_in_cents": 200,
+        "currency": "DKK"
+      },
+      "categorization": {
+        "category": "film_media",
+        "category_localized": "Film, medier og tv",
+        "subcategory": "comedy",
+        "subcategory_localized": "Comedy",
+        "type": "dinner",
+        "type_localized": "Smagning, Middag, Fællesspisning, Galla"
+      },
+      "location": {
+        "location_name": "Fuglebjerg forsamlinghus",
+        "address_line": "Lundevej 8",
+        "address_line_2": null,
+        "city": "Fuglebjerg",
+        "postal_code": "4250",
+        "country": "Danmark",
+        "country_code": "DK",
+        "macroregion": "Danmark",
+        "region": "Sjælland",
+        "subregion": "Vest- og Sydsjælland",
+        "coordinates": {
+          "latitude": 55.3068,
+          "longitude": 11.5488
+        }
+      },
+      "startdate": "2027-02-05T16:30:00Z",
+      "enddate": "2027-02-05T21:00:00Z",
+      "organization": {
+        "id": 1,
+        "domain": "billetto.dk"
+      },
+      "headliners": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total": 0
+      }
+    },
+    {
       "id": "2102595",
       "object": "public_event",
       "kind": "regular",
@@ -504,67 +560,11 @@
         "has_more": false,
         "total": 0
       }
-    },
-    {
-      "id": "2102332",
-      "object": "public_event",
-      "kind": "regular",
-      "state": "published",
-      "title": "Svampetur i Store Dyrehave",
-      "description": "Svampetur i Store Dyrehave med biolog Klara Rask\nKom med på en lærerig svampetur i Store Dyrehave med biolog og sankeekspert Klara Rask fra Vilde Råvarer.\nStore Dyrehave høre til en af de mange gode svampeskove vi har i Nordsjælland. Skoven er meget gammel og har aldrig været dyrket til landbrug, hvilket giver naturen helt særlig kvalitet. \nHer kan vi være heldige at finde Almindelig Kantarel, Tragtkantarel, Karl Johan og mange andre spisesvampe.\n\nI kommer både til at lære om spiselige, ikke-spiselige, og giftige svampe, og om hvordan man øger sine chancer for en succesfuld svampejagt.\nVi starter med en introduktion og går herefter en tur rundt i skoven. Undervejs, fortælles der om, hvad vi finder; om kendetegn, voksested, forvekslinger og tilberedning. Turen afsluttes med en grundig, fælles gennemgang af dagens fund, hvor vi sammenligner kendetegn på tværs af arterne, og hvor du får et personligt tjek af din egen svampekurv.\nTuren varer 2-3 timer og slutter samme sted som vi starter.\nAntal deltagere: Maks. 17 voksne\n\n\n\n\nMødested: Parkeringsplads på Isterødvej betegnet \"Parkering til skovtur i Hillerød\" på google maps\". \nMedbring:\n- Svampekurv og en lille skarp kniv (Obligatorisk udstyr, køb her hvis du ikke har derhjemme)\n- Praktiske sko\n- Tøj efter vejret\n\nBørn mellem 5-13 år er velkomne ved køb af børnebillet til en pris af 100 DKK. Turen er desværre ikke egnet til barnevogn.\n\n* Svampeturen er et kursus, hvis primære formål er at gøre dig klogere og bedre forberedt til at tage på svampetur. Tid og sted er nøje planlagt, så der er gode chancer for svampefangst. Der er altid svampe at finde, men der er desværre ingen garanti for fyldte kurve. I tilfælde af voldsom tørke i perioden, vil turen muligvis blive aflyst eller rykket til en anden dato med mulighed for refusion af billettens pris (eks gebyr).",
-      "url": "https://billetto.dk/e/svampetur-i-store-dyrehave-billetter-2102332?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
-      "branded_url": "https://billetto.dk/e/svampetur-i-store-dyrehave-billetter-2102332?utm_campaign=websites&utm_content=DK+7604695&utm_medium=publishers&utm_source=billetto+advertising",
-      "image_link": "https://billetto.imgix.net/1a9m3sy8rsetokp5i6d7cep7wudd?w=1200&h=675&fit=crop&auto=compress%2Cformat&rect=0%2C502%2C3648%2C2052&s=0291412fe0861b24a5df4e064657974f",
-      "availability": true,
-      "organiser": {
-        "id": 3092153,
-        "name": "Vilde Råvarer"
-      },
-      "minimum_price": {
-        "amount_in_cents": 100,
-        "currency": "DKK"
-      },
-      "categorization": {
-        "category": "food_drink",
-        "category_localized": "Mad & Drikke",
-        "subcategory": "food",
-        "subcategory_localized": "Mad",
-        "type": "class_training",
-        "type_localized": "Kursus, Workshop, Træning"
-      },
-      "location": {
-        "location_name": "Parkering til skovtur i Hillerød",
-        "address_line": "Isterødvejen 305",
-        "address_line_2": null,
-        "city": "Hillerød",
-        "postal_code": "3400",
-        "country": "Danmark",
-        "country_code": "DK",
-        "macroregion": "Danmark",
-        "region": "Hovedstaden",
-        "subregion": "Nordsjælland",
-        "coordinates": {
-          "latitude": 55.92,
-          "longitude": 12.3803
-        }
-      },
-      "startdate": "2027-09-25T08:00:00Z",
-      "enddate": "2027-09-25T11:00:00Z",
-      "organization": {
-        "id": 1,
-        "domain": "billetto.dk"
-      },
-      "headliners": {
-        "object": "list",
-        "data": [],
-        "has_more": false,
-        "total": 0
-      }
     }
   ],
   "has_more": true,
-  "total": 1088,
-  "url": "https://billetto.dk/api/v3/public/events?after=2102596&limit=10",
-  "next_url": "https://billetto.dk/api/v3/public/events?after=2102332&limit=10",
-  "prev_url": "https://billetto.dk/api/v3/public/events?before=2102595&limit=10"
+  "total": 1089,
+  "url": "https://billetto.dk/api/v3/public/events?after=2102603&limit=10",
+  "next_url": "https://billetto.dk/api/v3/public/events?after=2102340&limit=10",
+  "prev_url": "https://billetto.dk/api/v3/public/events?before=2102596&limit=10"
 }

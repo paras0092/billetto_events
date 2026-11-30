@@ -5,9 +5,8 @@ lets signed-in users like or dislike them. Votes are stored as domain events
 in Rails Event Store, and the counts on the page are built from those events.
 Sign-up, login and logout use Clerk.
 
-**Status:** setup and foundation done (facts, event store wrapper, command bus,
-async handlers, subscriptions). Billetto integration is next; see
-[docs/PLANNING.md](docs/PLANNING.md).
+**Status:** setup, foundation and the Billetto API integration are done. The
+import into the database is next; see [docs/PLANNING.md](docs/PLANNING.md).
 
 ## Requirements
 
@@ -17,7 +16,8 @@ async handlers, subscriptions). Billetto integration is next; see
 - Redis 7+ (Sidekiq job queue)
 - A Clerk development application. Its keys are needed for every Rails
   command, including migrations, because the app refuses to boot without them.
-- A Billetto API key pair (needed from the import story onwards)
+- A Billetto API key pair (optional in development: without keys the app
+  uses saved fixture data)
 
 ## Setup
 

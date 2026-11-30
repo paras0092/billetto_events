@@ -49,6 +49,7 @@ with its design.
 - Events are matched by Billetto's own ID.
 - The import runs in the background, never on page load.
 - The events page shows events that have not ended yet.
+- Only events with `state: "published"` are imported; others are skipped and logged.
 
 ## Commit convention
 

@@ -38,6 +38,33 @@ Async handlers (`include Handler.async(queue: "low")`) run in Sidekiq only after
 the transaction commits; nothing is queued if a command rolls back. Sync handlers
 run inside the transaction and are not used for external side effects.
 
+## Billetto integration
+
+`app/integrations/billetto` is an anti-corruption layer. Nothing outside it knows
+Billetto's URLs, headers, field names or HTTP errors.
+
+| Class                    | Job                                                                                         |
+| ------------------------ | ------------------------------------------------------------------------------------------- |
+| `Billetto::Adapter`      | `GET /api/v3/public/events` with `Api-Keypair`, timeouts, retries; returns `Billetto::Page` |
+| `Billetto::Page`         | One page of raw events and the cursor for the next page                                     |
+| `Billetto::EventMapper`  | Maps one raw event to our attributes; returns errors instead of raising                     |
+| `Billetto::FakeAdapter`  | Same interface, serves the fixtures; used in tests                                          |
+| `Billetto.build_adapter` | Picks the adapter for the environment                                                       |
+
+Field mapping (from real responses):
+
+| Our attribute           | Billetto field          | Notes                                    |
+| ----------------------- | ----------------------- | ---------------------------------------- |
+| `external_id`           | `id`                    | String                                   |
+| `title`                 | `title`                 | Stripped                                 |
+| `description`           | `description`           | Plain text, may be truncated by Billetto |
+| `starts_at` / `ends_at` | `startdate` / `enddate` | ISO 8601 UTC                             |
+| `image_url`             | `image_link`            |                                          |
+| `url`                   | `url`                   |                                          |
+
+Paging: `has_more` says whether another page exists; the cursor is the `after`
+value in `next_url`. Requests always go to the configured base URL.
+
 ## Streams
 
 To be added with the import (Part 4) and voting (Part 6).
