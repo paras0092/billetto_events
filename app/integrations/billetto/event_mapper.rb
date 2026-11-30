@@ -6,7 +6,7 @@ module Billetto
   class EventMapper
     Result = Data.define(:attributes, :errors) do
       def initialize(attributes:, errors:)
-        super(attributes: attributes.freeze, errors: errors.freeze)
+        super(attributes: attributes.dup.freeze, errors: errors.dup.freeze)
       end
 
       def valid?
