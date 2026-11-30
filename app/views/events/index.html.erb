@@ -2,7 +2,7 @@
 
 <% if @events.any? %>
   <ul class="events">
-    <%= render partial: "events/event", collection: @events, as: :event %>
+    <%= render partial: "events/event", collection: @events, as: :event, locals: { vote_counts: @vote_counts } %>
   </ul>
 <% elsif @page > 1 %>
   <p>No more events.</p>

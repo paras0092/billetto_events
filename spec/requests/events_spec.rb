@@ -120,4 +120,95 @@ RSpec.describe "Events page", type: :request do
 
     expect(twenty).to eq(one)
   end
+
+  describe "votes" do
+    let(:event) { create(:catalog_event) }
+
+    def event_html
+      response.body[%r{<li id="#{ActionView::RecordIdentifier.dom_id(event)}".*?</li>}m]
+    end
+
+    it "shows the counts for an event" do
+      Voting::EventVoteCount.create!(event: event, likes: 3, dislikes: 1)
+
+      get root_path
+
+      expect(event_html).to include("Like #{event.title} (3 likes)", "Dislike #{event.title} (1 dislike)")
+      expect(event_html.scan(%r{<span class="vote-count">(\d+)</span>}).flatten).to eq(%w[ 3 1 ])
+    end
+
+    it "shows 0 and 0 for an event without votes" do
+      event
+
+      get root_path
+
+      expect(event_html.scan(%r{<span class="vote-count">(\d+)</span>}).flatten).to eq(%w[ 0 0 ])
+    end
+
+    it "posts the buttons to the vote URLs" do
+      event
+
+      get root_path
+
+      expect(event_html).to include(
+        %(action="#{event_vote_path(event, direction: "up")}"),
+        %(action="#{event_vote_path(event, direction: "down")}")
+      )
+    end
+
+    it "uses POST forms, never links" do
+      event
+
+      get root_path
+
+      expect(event_html.scan('<form class="vote-form" method="post"').size).to eq(2)
+      expect(event_html).not_to include(%(<a href="#{event_vote_path(event, direction: "up")}"))
+    end
+
+    it "gives the buttons accessible labels" do
+      Voting::EventVoteCount.create!(event: event, likes: 3, dislikes: 1)
+
+      get root_path
+
+      expect(event_html).to include(%(aria-label="Like #{event.title} (3 likes)"))
+    end
+
+    it "escapes the event title in the labels" do
+      create(:catalog_event, title: %(A "quoted" <b>show</b>))
+
+      get root_path
+
+      expect(response.body).to include("Like A &quot;quoted&quot; &lt;b&gt;show&lt;/b&gt;")
+    end
+
+    it "loads the counts for the whole page in one query" do
+      create_list(:catalog_event, 3).each { |e| Voting::EventVoteCount.create!(event: e, likes: 1) }
+      queries = []
+      callback = lambda do |*, payload|
+        next if payload[:name] == "SCHEMA" || payload[:cached]
+
+        queries << payload[:sql] if payload[:sql].include?("voting_event_vote_counts")
+      end
+
+      ActiveSupport::Notifications.subscribed(callback, "sql.active_record") { get events_path }
+
+      expect(queries.size).to eq(1)
+    end
+
+    it "shows the new count after a signed-in user votes" do
+      sign_in_as("user_1")
+
+      post event_vote_path(event, direction: "up"), headers: { "HTTP_REFERER" => root_url }
+      follow_redirect!
+
+      expect(event_html).to include("(1 like)")
+    end
+
+    it "keeps the scroll position with Turbo morphing" do
+      get root_path
+
+      expect(response.body).to include('name="turbo-refresh-method" content="morph"')
+      expect(response.body).to include('name="turbo-refresh-scroll" content="preserve"')
+    end
+  end
 end

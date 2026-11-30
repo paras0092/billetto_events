@@ -1,3 +1,7 @@
+<% vote_count = vote_counts[event.id] %>
+<% likes = vote_count&.likes || 0 %>
+<% dislikes = vote_count&.dislikes || 0 %>
+
 <li id="<%= dom_id(event) %>" class="event">
   <% if event.image_url.present? %>
     <%= image_tag event.image_url, alt: "", loading: "lazy", class: "event-image" %>
@@ -16,5 +20,16 @@
     <% if event.description.present? %>
       <p><%= truncate(event.description, length: 200) %></p>
     <% end %>
+
+    <div class="votes">
+      <%= button_to event_vote_path(event, direction: "up"), class: "vote vote-up", form_class: "vote-form",
+                    aria: { label: "Like #{event.title} (#{pluralize(likes, 'like')})" } do %>
+        👍 <span class="vote-count"><%= likes %></span>
+      <% end %>
+      <%= button_to event_vote_path(event, direction: "down"), class: "vote vote-down", form_class: "vote-form",
+                    aria: { label: "Dislike #{event.title} (#{pluralize(dislikes, 'dislike')})" } do %>
+        👎 <span class="vote-count"><%= dislikes %></span>
+      <% end %>
+    </div>
   </div>
 </li>

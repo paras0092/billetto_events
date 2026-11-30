@@ -10,5 +10,14 @@ class EventsController < ApplicationController
 
     @next_page = @page + 1 if rows.size > PER_PAGE
     @events = rows.first(PER_PAGE)
+    @vote_counts = vote_counts_for(@events)
+  end
+
+  private
+
+  def vote_counts_for(events)
+    return {} if events.empty?
+
+    Voting::EventVoteCount.where(event_id: events.map(&:id)).index_by(&:event_id)
   end
 end

@@ -8,6 +8,7 @@
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
 
+    <%= turbo_refreshes_with method: :morph, scroll: :preserve %>
     <%= yield :head %>
 
     <link rel="icon" href="/icon.png" type="image/png">
@@ -31,7 +32,7 @@
 
       <nav data-controller="clerk-auth" data-clerk-auth-signed-in-value="<%= signed_in? %>">
         <% if signed_in? %>
-          <div data-clerk-auth-target="userButton"></div>
+          <div id="clerk-user-button" data-clerk-auth-target="userButton" data-turbo-permanent></div>
         <% else %>
           <button type="button" data-action="clerk-auth#signIn">Sign in</button>
           <button type="button" data-action="clerk-auth#signUp">Sign up</button>
