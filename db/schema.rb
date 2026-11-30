@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_11_30_061017) do
+ActiveRecord::Schema[8.1].define(version: 2026_11_30_124637) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -56,5 +56,17 @@ ActiveRecord::Schema[8.1].define(version: 2026_11_30_061017) do
     t.index ["stream", "position"], name: "index_event_store_events_in_streams_on_stream_and_position", unique: true
   end
 
+  create_table "voting_event_vote_counts", force: :cascade do |t|
+    t.bigint "event_id", null: false
+    t.integer "likes", default: 0, null: false
+    t.integer "dislikes", default: 0, null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["event_id"], name: "index_voting_event_vote_counts_on_event_id", unique: true
+    t.check_constraint "dislikes >= 0", name: "voting_event_vote_counts_dislikes_non_negative"
+    t.check_constraint "likes >= 0", name: "voting_event_vote_counts_likes_non_negative"
+  end
+
   add_foreign_key "event_store_events_in_streams", "event_store_events", column: "event_id", primary_key: "event_id"
+  add_foreign_key "voting_event_vote_counts", "catalog_events", column: "event_id"
 end

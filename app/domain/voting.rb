@@ -45,5 +45,5 @@ module Voting
     SCHEMA = VOTE_SCHEMA
   end
 
-  def self.subscriptions = {}
+  def self.subscriptions = CountVotes.subscriptions
 end

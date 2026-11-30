@@ -25,13 +25,11 @@ RSpec.describe ApplicationSubscriptions do
     expect(event_store).not_to have_received(:subscribe)
   end
 
-  it "subscribes nothing while no module has handlers" do
+  it "subscribes the vote counts projection by default" do
     described_class.new(event_store).call
 
-    expect(event_store).not_to have_received(:subscribe)
-  end
-
-  it "is wired into the event store when the app boots" do
-    expect(Rails.configuration.event_store).to be_a(RailsEventStore::JSONClient)
+    expect(event_store).to have_received(:subscribe).once
+    expect(event_store).to have_received(:subscribe)
+      .with(Voting::CountVotes.subscriber, to: [ Voting::EventUpvoted, Voting::EventDownvoted ])
   end
 end

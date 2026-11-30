@@ -50,12 +50,24 @@ RSpec.describe Voting do
     expect { described_class.user_stream(" ") }.to raise_error(ArgumentError)
   end
 
+  it "refuses event IDs that are not positive integers" do
+    [ nil, 0, -1, "42" ].each do |bad_id|
+      expect { described_class.event_stream(bad_id) }.to raise_error(ArgumentError, /positive Integer/)
+      expect { described_class.vote_stream(bad_id, "user_1") }.to raise_error(ArgumentError)
+    end
+  end
+
+  it "shares one schema between both facts" do
+    expect(Voting::EventUpvoted::SCHEMA).to equal(Voting::EventDownvoted::SCHEMA)
+  end
+
   it "publishes into all three streams" do
-    fact = Voting::EventUpvoted.strict(data: data.merge(user_id: clerk_id))
+    event_id = create(:catalog_event).id
+    fact = Voting::EventUpvoted.strict(data: data.merge(event_id: event_id, user_id: clerk_id))
     EventStore.new.publish(fact)
     store = Rails.configuration.event_store
 
-    [ described_class.vote_stream(42, clerk_id), described_class.event_stream(42), described_class.user_stream(clerk_id) ]
+    [ described_class.vote_stream(event_id, clerk_id), described_class.event_stream(event_id), described_class.user_stream(clerk_id) ]
       .each do |stream|
         expect(store.read.stream(stream).map(&:event_id)).to eq([ fact.event_id ])
       end
@@ -71,17 +83,13 @@ RSpec.describe Voting do
     expect(event_store).to have_received(:subscribe).with(subscriber, to: [ Voting::EventUpvoted ])
   end
 
-  it "has no subscriptions yet" do
-    expect(described_class.subscriptions).to eq({})
-  end
-
-  it "refuses event IDs that are not positive integers" do
-    expect { described_class.event_stream(nil) }.to raise_error(ArgumentError)
-    expect { described_class.event_stream("42") }.to raise_error(ArgumentError)
-    expect { described_class.vote_stream(0, "user_1") }.to raise_error(ArgumentError)
+  it "subscribes CountVotes to both voting facts" do
+    expect(described_class.subscriptions).to eq(
+      Voting::CountVotes.subscriber => [ Voting::EventUpvoted, Voting::EventDownvoted ]
+    )
   end
 
   it "rejects a String event_id in the fact" do
-    expect { Voting::EventUpvoted.strict(data: data.merge(event_id: "42")) }.to raise_error(Fact::SchemaError)
+   expect { Voting::EventUpvoted.strict(data: data.merge(event_id: "42")) }.to raise_error(Fact::SchemaError)
   end
 end
