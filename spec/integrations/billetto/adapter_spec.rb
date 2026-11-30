@@ -121,4 +121,17 @@ RSpec.describe Billetto::Adapter do
       expect(e.message).not_to include("secret")
     }
   end
+
+  it "raises Billetto::Error on other client errors without retrying" do
+    stub = stub_any(status: 404)
+
+    expect { adapter.list_events }.to raise_error(Billetto::Error, /request failed/)
+    expect(stub).to have_been_requested.once
+  end
+
+  it "ignores a blank cursor" do
+    stub_first_page
+
+    expect(adapter.list_events(cursor: "")).to be_a(Billetto::Page)
+  end
 end
