@@ -10,17 +10,19 @@ transaction commits. Pages read from **read models**, tables built from facts.
 
 ## Where each concept lives
 
-| Developer's Guide concept                         | File                                                           |
-| ------------------------------------------------- | -------------------------------------------------------------- |
-| Fact with `SCHEMA` and `stream_names`             | `lib/fact.rb`                                                  |
-| `event_store.publish(fact)` without a stream name | `lib/event_store.rb`                                           |
-| `include EventStoreInjector`                      | `lib/event_store_injector.rb`                                  |
-| Executable command, command handler               | `lib/command.rb`                                               |
-| Command bus                                       | `lib/command/bus.rb` and its steps in `lib/command/`           |
-| `include CommandBusInjector`                      | `lib/command_bus_injector.rb`                                  |
-| `Handler.async(queue:)`, `subscribes_to`          | `lib/handler.rb`                                               |
-| `ApplicationSubscriptions`                        | `lib/application_subscriptions.rb`                             |
-| Event store client, RES Browser                   | `config/initializers/rails_event_store.rb`, `config/routes.rb` |
+| Developer's Guide concept                         | File                                                                                 |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| Fact with `SCHEMA` and `stream_names`             | `lib/fact.rb`                                                                        |
+| `event_store.publish(fact)` without a stream name | `lib/event_store.rb`                                                                 |
+| `include EventStoreInjector`                      | `lib/event_store_injector.rb`                                                        |
+| Executable command, command handler               | `lib/command.rb`                                                                     |
+| Command bus                                       | `lib/command/bus.rb` and its steps in `lib/command/`                                 |
+| `include CommandBusInjector`                      | `lib/command_bus_injector.rb`                                                        |
+| `Handler.async(queue:)`, `subscribes_to`          | `lib/handler.rb`                                                                     |
+| `ApplicationSubscriptions`                        | `lib/application_subscriptions.rb`                                                   |
+| Event store client, RES Browser                   | `config/initializers/rails_event_store.rb`, `config/routes.rb`                       |
+| Authentication (`current_user_id`, guard)         | `app/controllers/application_controller.rb`                                          |
+| Sign-in UI (clerk-js, Stimulus)                   | `app/helpers/clerk_helper.rb`, `app/javascript/controllers/clerk_auth_controller.js` |
 
 ## Command bus steps
 
@@ -84,6 +86,40 @@ value in `next_url`. Requests always go to the configured base URL.
 Retries: the adapter retries each HTTP call; the job retries the whole sync for
 `Unavailable` and `RateLimited`, and discards `Unauthorized` and
 `InvalidResponse` with an error log.
+
+## Events page
+
+`EventsController#index` is a read-only query: no command, no bus.
+It reads `Catalog::Event.upcoming` (events not yet finished, ordered by
+`starts_at, id`), 20 per page, loading one extra row to know whether a next page
+exists. The page number is clamped to `1..10_000`. Billetto text is always
+escaped; external links use `rel="noopener noreferrer"`.
+
+## Authentication
+
+    Browser ── clerk-js (Clerk's forms) ──▶ Clerk
+       │  sets the __session cookie (a JWT signed by Clerk)
+       ▼
+    Clerk Rack middleware ── verifies the signature
+       ▼
+    ApplicationController#current_user_id  (clerk.user_id, no API call)
+       ▼
+    require_authentication!  ── guest: 303 to home (HTML/Turbo) or 401 (other)
+
+Sign-in flow:
+
+1. The layout loads clerk-js (`@clerk/clerk-js@6` and `@clerk/ui@1`) when the
+   Clerk public keys are set.
+2. The `clerk-auth` Stimulus controller waits for it and calls `Clerk.load()`.
+3. "Sign in" and "Sign up" open Clerk's modal forms.
+4. Clerk signs the user in and sets the `__session` cookie.
+5. The page was rendered for a guest, so the controller reloads it once
+   (guarded by a `sessionStorage` flag, so it can never loop).
+6. The server verifies the cookie, `signed_in?` is true, and the user menu shows.
+7. "Sign out" in the menu clears the cookie and returns to the home page.
+
+`current_user_id` is the only place that reads the user ID, so specs stub it
+(`sign_in_as`) and a Clerk change stays in one method.
 
 ## Streams
 

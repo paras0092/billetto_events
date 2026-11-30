@@ -5,8 +5,8 @@ lets signed-in users like or dislike them. Votes are stored as domain events
 in Rails Event Store, and the counts on the page are built from those events.
 Sign-up, login and logout use Clerk.
 
-**Status:** setup, foundation, the Billetto integration and the import are
-done. The events page and sign-in are next; see [docs/PLANNING.md](docs/PLANNING.md).
+**Status:** setup, foundation, the Billetto integration, the import and the events
+page with Clerk sign-in are done. Voting is next; see [docs/PLANNING.md](docs/PLANNING.md).
 
 ## Requirements
 
@@ -18,6 +18,7 @@ done. The events page and sign-in are next; see [docs/PLANNING.md](docs/PLANNING
   command, including migrations, because the app refuses to boot without them.
 - A Billetto API key pair (optional in development: without keys the app
   uses saved fixture data)
+- `CLERK_FRONTEND_API_URL`: Clerk Dashboard → Configure → API keys (a public value)
 
 ## Setup
 
@@ -92,3 +93,10 @@ I used an AI assistant (Claude) during this assignment for:
 
 I wrote the implementation and the specs myself, ran every command and test,
 and the decisions in `docs/DECISIONS.md` are my own.
+
+## Signing in locally
+
+1. Start the app with `bin/dev` (or `bin/rails server`) and open http://localhost:3000.
+2. Click **Sign up** and use a Clerk test email, for example `you+clerk_test@example.com`.
+   No real email is sent; the verification code is always `424242`.
+3. After signing up, the page reloads once and shows your user menu. Sign out from that menu.
