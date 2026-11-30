@@ -36,12 +36,12 @@ with its design.
 
 ## Required test categories
 
-| Category           | Planned spec                                                       |
-| ------------------ | ------------------------------------------------------------------ |
-| Data model         | Event validations (title, dates, unique Billetto ID)               |
-| Login and security | Guest is blocked from voting; signed-in user can vote              |
-| Event tracking     | Votes publish the right facts with the user ID; counts are correct |
-| Browser            | Sign up, log in, vote, log out                                     |
+| Category           | Planned spec                                                                             |
+| ------------------ | ---------------------------------------------------------------------------------------- |
+| Data model         | `spec/domain/catalog/event_spec.rb`: validations, unique index and date check constraint |
+| Login and security | Guest is blocked from voting; signed-in user can vote                                    |
+| Event tracking     | Votes publish the right facts with the user ID; counts are correct                       |
+| Browser            | Sign up, log in, vote, log out                                                           |
 
 ## Assumptions
 

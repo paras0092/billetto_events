@@ -65,6 +65,31 @@ Field mapping (from real responses):
 Paging: `has_more` says whether another page exists; the cursor is the `after`
 value in `next_url`. Requests always go to the configured base URL.
 
+## Import flow
+
+1. `ImportEventsJob` (Sidekiq, queue `default`) or `bin/rails billetto:import`
+   runs `Catalog::SyncFromBilletto`.
+2. The sync asks the Billetto adapter for one page. The HTTP call happens
+   outside any database transaction.
+3. It sends `Catalog::ImportEvents(events: page)` through the command bus:
+   one short transaction per page.
+4. `Catalog::Service` maps each event (`Billetto::EventMapper`), loads the
+   existing rows in one query, and inserts, updates or leaves each event
+   unchanged. Invalid events are logged and skipped.
+5. It publishes `EventImported` or `EventUpdated` for real changes, and one
+   `EventsBatchImported` per page.
+6. The sync repeats until the last page (at most 100 pages; a repeated cursor
+   raises).
+
+Retries: the adapter retries each HTTP call; the job retries the whole sync for
+`Unavailable` and `RateLimited`, and discards `Unauthorized` and
+`InvalidResponse` with an error log.
+
 ## Streams
 
-To be added with the import (Part 4) and voting (Part 6).
+| Stream               | Holds                                                           |
+| -------------------- | --------------------------------------------------------------- |
+| `Catalog$Event$<id>` | `EventImported` and `EventUpdated` for one catalog event        |
+| `Catalog$Imports`    | `EventsBatchImported` for every page, and every `EventImported` |
+
+Voting streams are added in Part 6.

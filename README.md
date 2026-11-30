@@ -5,8 +5,8 @@ lets signed-in users like or dislike them. Votes are stored as domain events
 in Rails Event Store, and the counts on the page are built from those events.
 Sign-up, login and logout use Clerk.
 
-**Status:** setup, foundation and the Billetto API integration are done. The
-import into the database is next; see [docs/PLANNING.md](docs/PLANNING.md).
+**Status:** setup, foundation, the Billetto integration and the import are
+done. The events page and sign-in are next; see [docs/PLANNING.md](docs/PLANNING.md).
 
 ## Requirements
 
@@ -22,11 +22,10 @@ import into the database is next; see [docs/PLANNING.md](docs/PLANNING.md).
 ## Setup
 
 ```bash
-git clone https://github.com/paras0092/billetto_events.git
-cd billetto_events
-bundle install
-cp .env.example .env    # fill in your Clerk (and later Billetto) keys
-bin/rails db:setup
+bin/rails server                             # http://localhost:3000
+bundle exec sidekiq -C config/sidekiq.yml    # background jobs
+bin/rails billetto:import                    # import events now (inline)
+bin/rails billetto:enqueue_import            # import events on Sidekiq
 ```
 
 ## Running
@@ -76,7 +75,9 @@ See [docs/DECISIONS.md](docs/DECISIONS.md).
 
 ## What I'd do next
 
-To be completed at the end of the timebox.
+- Schedule the import (for example with sidekiq-cron) instead of running it by hand.
+- Prevent overlapping imports with a PostgreSQL advisory lock (today the unique
+  index stops duplicates, and the job retries).
 
 ## Use of AI tools
 
