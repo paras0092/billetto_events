@@ -23,5 +23,7 @@ Rails.application.routes.draw do
   end
 
   root "events#index"
-  resources :events, only: :index
+  resources :events, only: :index do
+    post "votes/:direction", to: "votes#create", as: :vote, constraints: { direction: /up|down/ }
+  end
 end
