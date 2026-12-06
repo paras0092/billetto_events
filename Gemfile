@@ -60,7 +60,7 @@ gem "faraday-retry", "~> 2.4"
 
 gem "sidekiq", "~> 8.1"
 
-gem "clerk-sdk-ruby", "~> 9.0", require: "clerk"
+gem "clerk-sdk-ruby", "~> 9.1", require: "clerk"
 
 gem "dotenv-rails", "~> 3.2", groups: [ :development, :test ]
 
