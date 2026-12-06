@@ -53,7 +53,7 @@ group :development do
   gem "web-console"
 end
 
-gem "rails_event_store", "~> 3.2"
+gem "rails_event_store", "~> 3.3"
 
 gem "faraday", "~> 2.15"
 gem "faraday-retry", "~> 2.4"
