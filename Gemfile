@@ -70,6 +70,6 @@ gem "factory_bot_rails", "~> 6.5", groups: [ :development, :test ]
 gem "webmock", "~> 4.0", group: :test
 gem "capybara", "~> 3.40", group: :test
 gem "cuprite", "~> 0.21", group: :test
-gem "ruby_event_store-rspec", "~> 3.2", group: :test
+gem "ruby_event_store-rspec", "~> 3.3", group: :test
 
 gem "ostruct", "~> 0.6.3"
